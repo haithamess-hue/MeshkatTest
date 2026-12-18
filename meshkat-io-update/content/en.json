@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "title": "Meshkat — Vetted product talent for startups",
+    "description": "Meshkat finds, interviews and scores product managers, product designers and product engineers for funded startups."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "hire": "Hire talent",
+    "langSwitch": "العربية",
+    "langSwitchLabel": "Switch to Arabic",
+    "logoAlt": "Meshkat — home",
+    "candidates": "For candidates",
+    "companies": "For companies"
+  },
+  "hero": {
+    "eyebrow": "Vetted product talent",
+    "headlineOptions": [
+      "Builders for startups.",
+      "Your next product hire, already interviewed.",
+      "Product talent, scored before you meet them."
+    ],
+    "subline": "We find product managers, designers and engineers for startups. Every candidate is interviewed on video and scored before you meet them.",
+    "ctaHire": "Hire talent",
+    "mock": {
+      "tag": "Example",
+      "candidate": "Candidate A · Senior Product Manager",
+      "meta": "7 yrs · Fintech · Open to remote",
+      "video": "Recorded interview · 30 min",
+      "overall": "/ 5 overall",
+      "overallValue": "4.4",
+      "scores": [
+        "Product sense",
+        "Execution",
+        "Data & metrics",
+        "Communication",
+        "Leadership"
+      ],
+      "verdict": "✓ Recommended — ready to meet",
+      "caption": "What you get for every candidate (example)."
+    },
+    "scroll": "Scroll down"
+  },
+  "how": {
+    "kicker": "3 steps",
+    "title": "How it works",
+    "steps": [
+      {
+        "title": "Tell us the role",
+        "text": "A 2-minute form. That’s it."
+      },
+      {
+        "title": "Meet 3 vetted candidates",
+        "text": "Each one comes with a recorded interview and a clear score."
+      },
+      {
+        "title": "Hire",
+        "text": "You pick. We handle the follow-up."
+      }
+    ],
+    "kicker2": "Process"
+  },
+  "why": {
+    "title": "Why founders use Meshkat",
+    "cards": [
+      {
+        "title": "Scored, not screened",
+        "text": "Every candidate is rated on the same 5-part scorecard. You compare scores, not CVs."
+      },
+      {
+        "title": "See them before you meet them",
+        "text": "Watch the interview before you spend an hour on a call."
+      },
+      {
+        "title": "Product only",
+        "text": "PMs, designers and engineers. Nothing else. We know what good looks like."
+      },
+      {
+        "title": "Hired for how you work",
+        "text": "On-site, hybrid or remote. We find people who fit the way your team works."
+      }
+    ],
+    "kicker": "What you get"
+  },
+  "proof": {
+    "title": "What clients say",
+    "quote": "[PLACEHOLDER] Add an approved client quote here.",
+    "name": "[PLACEHOLDER] Name",
+    "role": "[PLACEHOLDER] Role, Company"
+  },
+  "forms": {
+    "title": "Tell us who you need",
+    "subtitle": "Takes about 2 minutes. We reply within 1 working day.",
+    "requiredNote": "Fields marked * are required.",
+    "optional": "optional",
+    "choose": "Choose…",
+    "sending": "Sending…",
+    "errorNotConfigured": "Sorry, this form isn't connected yet. Please email us instead or try again later.",
+    "errorNetwork": "We couldn't send your answers. Please check your connection and try again.",
+    "fixErrors": "Please fix the highlighted fields.",
+    "company": {
+      "fullName": "Full name",
+      "email": "Work email",
+      "companyName": "Company name",
+      "companyWebsite": "Company website",
+      "roleTitle": "Role title",
+      "roleType": "Role type",
+      "roleOther": "Which role?",
+      "roleOtherHint": "e.g. Solutions Architect, Game Designer",
+      "level": "Level",
+      "workSetup": "Work setup",
+      "location": "City / country",
+      "salaryRange": "Salary range (with currency, per month or per year)",
+      "salaryHint": "e.g. $140k–170k a year",
+      "timing": "How soon do you need someone?",
+      "notes": "Anything else we should know?",
+      "submit": "Send request",
+      "success": "Thanks — we'll reply within 1 working day."
+    },
+    "kicker": "Request"
+  },
+  "options": {
+    "roleTypes": [
+      {
+        "value": "Product Manager",
+        "label": "Product Manager"
+      },
+      {
+        "value": "Product Designer",
+        "label": "Product Designer"
+      },
+      {
+        "value": "UX Researcher",
+        "label": "UX Researcher"
+      },
+      {
+        "value": "Product Engineer",
+        "label": "Product Engineer"
+      },
+      {
+        "value": "Frontend Engineer",
+        "label": "Frontend Engineer"
+      },
+      {
+        "value": "Backend Engineer",
+        "label": "Backend Engineer"
+      },
+      {
+        "value": "Full-stack Engineer",
+        "label": "Full-stack Engineer"
+      },
+      {
+        "value": "Mobile Engineer",
+        "label": "Mobile Engineer (iOS / Android)"
+      },
+      {
+        "value": "AI / ML Engineer",
+        "label": "AI / ML Engineer"
+      },
+      {
+        "value": "Data Engineer",
+        "label": "Data Engineer"
+      },
+      {
+        "value": "Data Scientist / Analyst",
+        "label": "Data Scientist / Analyst"
+      },
+      {
+        "value": "DevOps / Platform Engineer",
+        "label": "DevOps / Platform Engineer"
+      },
+      {
+        "value": "QA Engineer",
+        "label": "QA / Test Engineer"
+      },
+      {
+        "value": "Security Engineer",
+        "label": "Security Engineer"
+      },
+      {
+        "value": "Engineering Manager",
+        "label": "Engineering Manager / Tech Lead"
+      },
+      {
+        "value": "Growth / Product Marketing",
+        "label": "Growth / Product Marketing"
+      },
+      {
+        "value": "Other",
+        "label": "Other (type your role)"
+      }
+    ],
+    "levels": [
+      {
+        "value": "Junior",
+        "label": "Junior"
+      },
+      {
+        "value": "Mid",
+        "label": "Mid"
+      },
+      {
+        "value": "Senior",
+        "label": "Senior"
+      },
+      {
+        "value": "Lead",
+        "label": "Lead"
+      },
+      {
+        "value": "Head of",
+        "label": "Head of"
+      }
+    ],
+    "workSetup": [
+      {
+        "value": "On-site",
+        "label": "On-site"
+      },
+      {
+        "value": "Hybrid",
+        "label": "Hybrid"
+      },
+      {
+        "value": "Remote",
+        "label": "Remote"
+      }
+    ],
+    "timing": [
+      {
+        "value": "ASAP",
+        "label": "ASAP"
+      },
+      {
+        "value": "Within 1 month",
+        "label": "Within 1 month"
+      },
+      {
+        "value": "1-3 months",
+        "label": "1–3 months"
+      },
+      {
+        "value": "Just exploring",
+        "label": "Just exploring"
+      }
+    ]
+  },
+  "errors": {
+    "required": "Please fill this in.",
+    "select": "Please choose one.",
+    "email": "Please enter a valid email, like name@company.com.",
+    "url": "Please enter a valid link, like example.com."
+  },
+  "finalCta": {
+    "title": "Ready to meet your next builder?",
+    "button": "Hire talent",
+    "kicker": "Get started"
+  },
+  "footer": {
+    "location": "Meshkat",
+    "contact": "Email us",
+    "linkedin": "LinkedIn",
+    "copyright": "© {year} Meshkat. All rights reserved.",
+    "credit": "Milky Way: NASA, Artemis II crew · Space photos: NASA · Galaxy: NASA/ESA Hubble"
+  },
+  "fallback": "This page needs JavaScript to load. Please refresh, or try another browser.",
+  "stats": {
+    "items": [
+      {
+        "value": "2",
+        "unit": "min",
+        "label": "To brief us"
+      },
+      {
+        "value": "3",
+        "unit": "",
+        "label": "Vetted candidates"
+      },
+      {
+        "value": "5",
+        "unit": "",
+        "label": "Areas scored"
+      },
+      {
+        "value": "1",
+        "unit": "day",
+        "label": "To hear back"
+      }
+    ]
+  },
+  "overview": {
+    "kicker": "The scorecard",
+    "title": "Measured before you meet",
+    "text": "Every candidate is interviewed on video and rated on the same five areas: product sense, execution, data and metrics, communication and leadership. You compare scores side by side, not CVs."
+  },
+  "candidatesMeta": {
+    "title": "Meshkat — For product builders",
+    "description": "Product managers, designers and engineers: share your profile with Meshkat to be considered for startup roles."
+  },
+  "cand": {
+    "eyebrow": "For product builders",
+    "title": "Get matched with startups worth joining.",
+    "sub": "Product managers, designers and engineers: share your profile once. We interview you on video, score you, and introduce you to startups that fit.",
+    "cta": "Submit your profile",
+    "howKicker": "Process",
+    "howTitle": "How it works",
+    "steps": [
+      {
+        "title": "Share your profile",
+        "text": "Your experience, your links and what you want next."
+      },
+      {
+        "title": "Record an interview",
+        "text": "We interview you on video and score you on five areas."
+      },
+      {
+        "title": "Meet startups that fit",
+        "text": "We introduce you to teams hiring for your level and the way you like to work."
+      }
+    ],
+    "formKicker": "Apply",
+    "formTitle": "Submit your profile",
+    "formSub": "Takes about 3 minutes. We'll email you about next steps.",
+    "fields": {
+      "fullName": "Full name",
+      "email": "Email",
+      "linkedin": "LinkedIn profile",
+      "portfolio": "Portfolio, GitHub or website",
+      "roleType": "What do you do?",
+      "roleOther": "Tell us your role",
+      "roleOtherHint": "e.g. Solutions Architect, Game Designer",
+      "level": "Level",
+      "location": "City / country",
+      "workSetup": "Preferred work setup",
+      "availability": "When could you start?",
+      "salary": "Expected salary (with currency, per month or per year)",
+      "salaryHint": "e.g. $140k–170k a year",
+      "built": "Something you built that you're proud of",
+      "builtHint": "A product, a feature, a launch… and the impact it had.",
+      "submit": "Submit profile",
+      "success": "Thanks, your profile is in. We'll email you about next steps."
+    }
+  },
+  "candOptions": {
+    "availability": [
+      {
+        "value": "Now",
+        "label": "Now"
+      },
+      {
+        "value": "Within 1 month",
+        "label": "Within 1 month"
+      },
+      {
+        "value": "1-3 months",
+        "label": "1–3 months"
+      },
+      {
+        "value": "Just exploring",
+        "label": "Just exploring"
+      }
+    ]
+  }
+}

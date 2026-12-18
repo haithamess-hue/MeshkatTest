@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The title and description below are English fallbacks for search engines and link previews.
+       On the live page they are replaced from content/en.json or content/ar.json. -->
+  <title>Meshkat — Vetted product talent for startups</title>
+  <meta name="description" content="Meshkat finds, interviews and scores product managers, product designers and product engineers for funded startups.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Sharing (Open Graph / social cards) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Meshkat">
+  <meta property="og:title" content="Meshkat — Vetted product talent for startups">
+  <meta property="og:description" content="Meshkat finds, interviews and scores product managers, product designers and product engineers for funded startups.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/icon-512.png" sizes="512x512" type="image/png">
+  <link rel="icon" href="assets/favicon-64.png" sizes="64x64" type="image/png">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip"></a>
+
+  <!-- Shown only if the page text could not load -->
+  <noscript><p class="fallback">This page needs JavaScript to load. Please refresh, or try another browser. · تحتاج هذه الصفحة إلى JavaScript لتعمل.</p></noscript>
+  <p class="fallback" id="load-error" hidden>This page could not load. Please refresh. · تعذّر تحميل الصفحة، يرجى التحديث.</p>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="wide topbar-inner">
+      <a class="logo" href="#top"><img class="logo-word" src="assets/logo.png" width="713" height="149" alt="" data-i18n-attr="alt:nav.logoAlt"></a>
+      <div class="topbar-actions">
+        <a class="nav-link" href="candidates.html" data-i18n="nav.candidates"></a>
+        <button type="button" class="lang-switch" id="lang-switch" data-i18n="nav.langSwitch" data-i18n-attr="aria-label:nav.langSwitchLabel"></button>
+        <a class="btn btn-sm" href="#forms" data-goto="company" data-i18n="nav.hire"></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero: full screen, Earth horizon photo -->
+    <section class="hero" id="top">
+      <div class="wide hero-inner">
+        <p class="overline" data-i18n="hero.eyebrow"></p>
+        <h1 class="hero-title" data-i18n="hero.headlineOptions.0"></h1>
+        <p class="hero-sub" data-i18n="hero.subline"></p>
+        <div class="hero-ctas">
+          <a class="btn btn-solid" href="#forms" data-goto="company" data-i18n="hero.ctaHire"></a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#stats" data-i18n-attr="aria-label:hero.scroll">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- 2. Big numbers -->
+    <section class="stats" id="stats">
+      <ul class="wide stats-row">
+        <li><p class="stat"><span data-i18n="stats.items.0.value"></span><small data-i18n="stats.items.0.unit"></small></p><p class="stat-label" data-i18n="stats.items.0.label"></p></li>
+        <li><p class="stat"><span data-i18n="stats.items.1.value"></span></p><p class="stat-label" data-i18n="stats.items.1.label"></p></li>
+        <li><p class="stat"><span data-i18n="stats.items.2.value"></span></p><p class="stat-label" data-i18n="stats.items.2.label"></p></li>
+        <li><p class="stat"><span data-i18n="stats.items.3.value"></span><small data-i18n="stats.items.3.unit"></small></p><p class="stat-label" data-i18n="stats.items.3.label"></p></li>
+      </ul>
+    </section>
+
+    <!-- 3. Overview -->
+    <section class="section overview" id="overview">
+      <div class="wide">
+        <div class="split-text">
+          <p class="overline" data-i18n="overview.kicker"></p>
+          <h2 class="title" data-i18n="overview.title"></h2>
+          <p class="body" data-i18n="overview.text"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. How it works: spec table -->
+    <section class="section" id="how">
+      <div class="wide split">
+        <div class="split-text">
+          <p class="overline" data-i18n="how.kicker2"></p>
+          <h2 class="title" data-i18n="how.title"></h2>
+          <p class="note" data-i18n="how.kicker"></p>
+        </div>
+        <ol class="spec">
+          <li><span class="spec-k"><b>01</b><span data-i18n="how.steps.0.title"></span></span><span class="spec-v" data-i18n="how.steps.0.text"></span></li>
+          <li><span class="spec-k"><b>02</b><span data-i18n="how.steps.1.title"></span></span><span class="spec-v" data-i18n="how.steps.1.text"></span></li>
+          <li><span class="spec-k"><b>03</b><span data-i18n="how.steps.2.title"></span></span><span class="spec-v" data-i18n="how.steps.2.text"></span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Why Meshkat -->
+    <section class="section" id="why">
+      <div class="wide">
+        <p class="overline" data-i18n="why.kicker"></p>
+        <h2 class="title" data-i18n="why.title"></h2>
+        <div class="why-grid">
+          <article><h3 data-i18n="why.cards.0.title"></h3><p data-i18n="why.cards.0.text"></p></article>
+          <article><h3 data-i18n="why.cards.1.title"></h3><p data-i18n="why.cards.1.text"></p></article>
+          <article><h3 data-i18n="why.cards.2.title"></h3><p data-i18n="why.cards.2.text"></p></article>
+          <article><h3 data-i18n="why.cards.3.title"></h3><p data-i18n="why.cards.3.text"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof (hidden until settings.json "showProof" is true) -->
+    <section class="section" id="proof" hidden>
+      <div class="wide">
+        <h2 class="title" data-i18n="proof.title"></h2>
+        <figure class="quote">
+          <blockquote><p data-i18n="proof.quote"></p></blockquote>
+          <figcaption><strong data-i18n="proof.name"></strong> · <span data-i18n="proof.role"></span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. Request form -->
+    <section class="section" id="forms">
+      <div class="narrow">
+        <p class="overline" data-i18n="forms.kicker"></p>
+        <h2 class="title" data-i18n="forms.title"></h2>
+        <p class="body" data-i18n="forms.subtitle"></p>
+
+          <!-- 5.1 Company request form -->
+          <div class="panel" id="panel-company" tabindex="-1">
+            <form class="form" id="form-company" data-form-type="company" novalidate>
+              <p class="req-note" data-i18n="forms.requiredNote"></p>
+              <div class="hp" aria-hidden="true"><label for="c-hp">Website URL</label><input id="c-hp" name="website_url" type="text" tabindex="-1" autocomplete="off"></div>
+  
+              <div class="grid-2">
+                <div class="field">
+                  <label for="c-fullName"><span data-i18n="forms.company.fullName"></span><span class="req" aria-hidden="true">*</span></label>
+                  <input id="c-fullName" name="fullName" type="text" autocomplete="name" required>
+                  <p class="field-error" id="c-fullName-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-email"><span data-i18n="forms.company.email"></span><span class="req" aria-hidden="true">*</span></label>
+                  <input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" dir="ltr" required data-validate="email">
+                  <p class="field-error" id="c-email-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-companyName"><span data-i18n="forms.company.companyName"></span><span class="req" aria-hidden="true">*</span></label>
+                  <input id="c-companyName" name="companyName" type="text" autocomplete="organization" required>
+                  <p class="field-error" id="c-companyName-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-companyWebsite"><span data-i18n="forms.company.companyWebsite"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                  <input id="c-companyWebsite" name="companyWebsite" type="url" inputmode="url" autocomplete="url" dir="ltr" data-validate="url">
+                  <p class="field-error" id="c-companyWebsite-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-roleTitle"><span data-i18n="forms.company.roleTitle"></span><span class="req" aria-hidden="true">*</span></label>
+                  <input id="c-roleTitle" name="roleTitle" type="text" required>
+                  <p class="field-error" id="c-roleTitle-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-roleType"><span data-i18n="forms.company.roleType"></span><span class="req" aria-hidden="true">*</span></label>
+                  <select id="c-roleType" name="roleType" required data-options="options.roleTypes" data-other="c-roleOther-field"></select>
+                  <p class="field-error" id="c-roleType-err"></p>
+                </div>
+                <div class="field" id="c-roleOther-field" hidden>
+                  <label for="c-roleOther"><span data-i18n="forms.company.roleOther"></span><span class="req" aria-hidden="true">*</span></label>
+                  <input id="c-roleOther" name="roleOther" type="text" maxlength="80" disabled data-i18n-attr="placeholder:forms.company.roleOtherHint">
+                  <p class="field-error" id="c-roleOther-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-level"><span data-i18n="forms.company.level"></span><span class="req" aria-hidden="true">*</span></label>
+                  <select id="c-level" name="level" required data-options="options.levels"></select>
+                  <p class="field-error" id="c-level-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-workSetup"><span data-i18n="forms.company.workSetup"></span><span class="req" aria-hidden="true">*</span></label>
+                  <select id="c-workSetup" name="workSetup" required data-options="options.workSetup"></select>
+                  <p class="field-error" id="c-workSetup-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-location"><span data-i18n="forms.company.location"></span><span class="req" aria-hidden="true">*</span></label>
+                  <input id="c-location" name="location" type="text" autocomplete="address-level2" required>
+                  <p class="field-error" id="c-location-err"></p>
+                </div>
+                <div class="field">
+                  <label for="c-salaryRange"><span data-i18n="forms.company.salaryRange"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                  <input id="c-salaryRange" name="salaryRange" type="text" data-i18n-attr="placeholder:forms.company.salaryHint">
+                  <p class="field-error" id="c-salaryRange-err"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="c-timing"><span data-i18n="forms.company.timing"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="c-timing" name="timing" required data-options="options.timing"></select>
+                <p class="field-error" id="c-timing-err"></p>
+              </div>
+              <div class="field">
+                <label for="c-notes"><span data-i18n="forms.company.notes"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                <textarea id="c-notes" name="notes" rows="4"></textarea>
+              </div>
+  
+              <p class="form-status" role="alert"></p>
+              <button type="submit" class="btn btn-solid btn-block" data-i18n="forms.company.submit" data-label="forms.company.submit"></button>
+            </form>
+          <div class="success" hidden tabindex="-1" role="status">
+            <svg class="icon-xl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>
+            <p data-i18n="forms.company.success"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Final call to action: sunrise -->
+    <section class="final" id="talk">
+      <div class="wide final-inner">
+        <p class="overline" data-i18n="finalCta.kicker"></p>
+        <h2 class="title" data-i18n="finalCta.title"></h2>
+        <a class="btn btn-solid" href="#forms" data-goto="company" data-i18n="finalCta.button"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wide footer-inner">
+      <p data-i18n="footer.location"></p>
+      <p class="footer-links">
+        <a href="candidates.html" data-i18n="nav.candidates"></a>
+        <a href="#" data-link="email" data-i18n="footer.contact"></a>
+        <a href="#" data-link="linkedin" target="_blank" rel="noopener" data-i18n="footer.linkedin"></a>
+      </p>
+      <p class="credit" data-i18n="footer.credit"></p>
+      <p data-i18n="footer.copyright"></p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
