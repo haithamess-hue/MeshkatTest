@@ -42,7 +42,7 @@ Open `content/settings.json`:
 ```json
 "formEndpoint": "https://formspree.io/f/...",
 "calendarUrl":  "PASTE_YOUR_CALENDAR_LINK_HERE",
-"contactEmail": "Haitham@meshkat.io",
+"contactEmail": "talents@meshkat.io",
 "linkedinUrl":  "PASTE_YOUR_LINKEDIN_PAGE_URL_HERE",
 "showProof": false,
 "privacyUrl": "PASTE_YOUR_PRIVACY_POLICY_URL_HERE",
