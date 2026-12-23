@@ -479,3 +479,4 @@ html[lang="ar"] .tab { font-family: var(--font-ar); }
 .tab:hover { color: var(--ink); }
 .tab[aria-selected="true"] { background: var(--ink); color: #0b0b0d; }
 #how .tabs { margin: 8px 0 0; }
+#forms .tabs { max-width: none; } /* as wide as the form */
