@@ -34,16 +34,40 @@ const FORMS = {
       ['companyWebsite', 'Company website'],
       ['roleTitle', 'Role title'],
       ['roleType', 'Role type'],
+      ['roleOther', 'Role (other)'],
       ['level', 'Level'],
       ['workSetup', 'Work setup'],
       ['location', 'City / country'],
-      ['salaryRange', 'Salary range (monthly)'],
+      ['salaryRange', 'Salary range'],
       ['timing', 'How soon'],
       ['notes', 'Anything else'],
     ],
     subject: function (p) {
       return 'New company request — ' + (p.companyName || '?') + ' — ' + (p.roleTitle || '?');
     },
+  },
+  candidate: {
+    sheet: 'Candidates',
+    fields: [
+      ['fullName', 'Full name'],
+      ['email', 'Email'],
+      ['linkedin', 'LinkedIn'],
+      ['portfolio', 'Portfolio'],
+      ['roleType', 'Role type'],
+      ['roleOther', 'Role (other)'],
+      ['level', 'Level'],
+      ['location', 'City / country'],
+      ['workSetup', 'Work setup'],
+      ['availability', 'Can start'],
+      ['salaryExpectation', 'Expected salary'],
+      ['proudOf', 'Proud of'],
+    ],
+    subject: function (p) { return 'New candidate — ' + (p.fullName || '?'); },
+  },
+  newsletter: {
+    sheet: 'Newsletter',
+    fields: [['email', 'Email']],
+    subject: function (p) { return 'New newsletter sign-up — ' + (p.email || '?'); },
   },
 };
 
@@ -100,7 +124,7 @@ function doGet() {
 
 /**
  * Optional: run this once from the Apps Script editor (select "testSetup" → Run).
- * It asks for permission, creates both tabs, and sends you a test email.
+ * It asks for permission, creates the tabs, and sends you a test email.
  */
 function testSetup() {
   Object.keys(FORMS).forEach(function (k) { getSheet_(FORMS[k]); });

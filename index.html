@@ -43,94 +43,165 @@
   <header class="topbar">
     <div class="wide topbar-inner">
       <a class="logo" href="#top"><img class="logo-square" src="assets/icon-512.png" width="512" height="512" alt="" data-i18n-attr="alt:nav.logoAlt"></a>
+      <nav class="nav-links" data-i18n-attr="aria-label:nav.menu">
+        <a href="#why" data-i18n="nav.benefits"></a>
+        <a href="#how" data-i18n="nav.how"></a>
+        <a href="#pricing" data-i18n="nav.pricing"></a>
+        <a href="#proof" data-i18n="nav.proof" data-needs-proof hidden></a>
+        <a href="#faq" data-i18n="nav.faq"></a>
+      </nav>
       <div class="topbar-actions">
-        <a class="nav-link" href="candidates.html" data-i18n="nav.candidates"></a>
         <button type="button" class="lang-switch" id="lang-switch" data-i18n="nav.langSwitch" data-i18n-attr="aria-label:nav.langSwitchLabel"></button>
-        <a class="btn btn-sm" href="#forms" data-goto="company" data-i18n="nav.hire"></a>
+        <a class="btn btn-solid btn-sm" href="#forms" data-goto="company" data-i18n="nav.hire"></a>
+        <details class="menu" id="menu">
+          <summary data-i18n-attr="aria-label:nav.menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></summary>
+          <nav>
+            <a href="#why" data-i18n="nav.benefits"></a>
+            <a href="#how" data-i18n="nav.how"></a>
+            <a href="#pricing" data-i18n="nav.pricing"></a>
+            <a href="#proof" data-i18n="nav.proof" data-needs-proof hidden></a>
+            <a href="#faq" data-i18n="nav.faq"></a>
+            <a href="candidates.html" data-i18n="nav.candidates"></a>
+          </nav>
+        </details>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- 1. Hero: full screen, Earth horizon photo -->
-    <section class="hero" id="top">
+    <!-- 1. Hero: text on one side, the product (an example scorecard) on the other -->
+    <section class="hero hero-split" id="top">
       <div class="wide hero-inner">
-        <p class="overline" data-i18n="hero.eyebrow"></p>
-        <h1 class="hero-title" data-i18n="hero.headlineOptions.0"></h1>
-        <p class="hero-sub" data-i18n="hero.subline"></p>
-        <div class="hero-ctas">
-          <a class="btn btn-solid" href="#forms" data-goto="company" data-i18n="hero.ctaHire"></a>
-          <a class="btn" href="#forms" data-link="calendar" data-i18n="hero.ctaCall"></a>
+        <div class="hero-text">
+          <p class="hero-proof">
+            <span class="faces" aria-hidden="true">
+              <i><svg viewBox="0 0 24 24"><path d="M5 19V9M12 19V5M19 19v-7"/></svg></i>
+              <i><svg viewBox="0 0 24 24"><path d="M5 19l1-4L16 5l3 3L9 18z"/></svg></i>
+              <i><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></i>
+            </span>
+            <span data-i18n="hero.proof"></span>
+          </p>
+          <h1 class="hero-title" data-i18n="hero.headlineOptions.0"></h1>
+          <p class="hero-sub" data-i18n="hero.subline"></p>
+          <div class="hero-ctas">
+            <a class="btn btn-solid" href="#forms" data-goto="company" data-i18n="hero.ctaHire"></a>
+            <a class="btn" href="#forms" data-link="calendar" data-i18n="hero.ctaCall"></a>
+          </div>
         </div>
-      </div>
-      <a class="scroll-cue" href="#stats" data-i18n-attr="aria-label:hero.scroll">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
-      </a>
-    </section>
-
-    <!-- 2. Big numbers -->
-    <section class="stats" id="stats">
-      <ul class="wide stats-row">
-        <li><p class="stat"><span data-i18n="stats.items.0.value"></span><small data-i18n="stats.items.0.unit"></small></p><p class="stat-label" data-i18n="stats.items.0.label"></p></li>
-        <li><p class="stat"><span data-i18n="stats.items.1.value"></span></p><p class="stat-label" data-i18n="stats.items.1.label"></p></li>
-        <li><p class="stat"><span data-i18n="stats.items.2.value"></span></p><p class="stat-label" data-i18n="stats.items.2.label"></p></li>
-        <li><p class="stat"><span data-i18n="stats.items.3.value"></span><small data-i18n="stats.items.3.unit"></small></p><p class="stat-label" data-i18n="stats.items.3.label"></p></li>
-      </ul>
-    </section>
-
-    <!-- 3. Overview -->
-    <section class="section overview" id="overview">
-      <div class="wide">
-        <div class="split-text">
-          <p class="overline" data-i18n="overview.kicker"></p>
-          <h2 class="title" data-i18n="overview.title"></h2>
-          <p class="body" data-i18n="overview.text"></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. How it works: spec table -->
-    <section class="section" id="how">
-      <div class="wide split">
-        <div class="split-text">
-          <p class="overline" data-i18n="how.kicker2"></p>
-          <h2 class="title" data-i18n="how.title"></h2>
-          <p class="note" data-i18n="how.kicker"></p>
-        </div>
-        <ol class="spec">
-          <li><span class="spec-k"><b>01</b><span data-i18n="how.steps.0.title"></span></span><span class="spec-v" data-i18n="how.steps.0.text"></span></li>
-          <li><span class="spec-k"><b>02</b><span data-i18n="how.steps.1.title"></span></span><span class="spec-v" data-i18n="how.steps.1.text"></span></li>
-          <li><span class="spec-k"><b>03</b><span data-i18n="how.steps.2.title"></span></span><span class="spec-v" data-i18n="how.steps.2.text"></span></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 5. Why Meshkat -->
-    <section class="section" id="why">
-      <div class="wide">
-        <p class="overline" data-i18n="why.kicker"></p>
-        <h2 class="title" data-i18n="why.title"></h2>
-        <div class="why-grid">
-          <article><h3 data-i18n="why.cards.0.title"></h3><p data-i18n="why.cards.0.text"></p></article>
-          <article><h3 data-i18n="why.cards.1.title"></h3><p data-i18n="why.cards.1.text"></p></article>
-          <article><h3 data-i18n="why.cards.2.title"></h3><p data-i18n="why.cards.2.text"></p></article>
-          <article><h3 data-i18n="why.cards.3.title"></h3><p data-i18n="why.cards.3.text"></p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Proof (hidden until settings.json "showProof" is true) -->
-    <section class="section" id="proof" hidden>
-      <div class="wide">
-        <h2 class="title" data-i18n="proof.title"></h2>
-        <figure class="quote">
-          <blockquote><p data-i18n="proof.quote"></p></blockquote>
-          <figcaption><strong data-i18n="proof.name"></strong> · <span data-i18n="proof.role"></span></figcaption>
+        <figure class="scorecard">
+          <div class="sc-head">
+            <div><p class="sc-name" data-i18n="hero.mock.candidate"></p><p class="sc-meta" data-i18n="hero.mock.meta"></p></div>
+            <span class="sc-tag" data-i18n="hero.mock.tag"></span>
+          </div>
+          <div class="sc-video">
+            <span class="sc-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></svg></span>
+            <span class="sc-video-label" data-i18n="hero.mock.video"></span>
+          </div>
+          <p class="sc-overall"><span class="sc-big" data-i18n="hero.mock.overallValue"></span><span data-i18n="hero.mock.overall"></span></p>
+          <ul class="sc-bars">
+            <li style="--v:92%"><span data-i18n="hero.mock.scores.0"></span><i></i></li>
+            <li style="--v:88%"><span data-i18n="hero.mock.scores.1"></span><i></i></li>
+            <li style="--v:84%"><span data-i18n="hero.mock.scores.2"></span><i></i></li>
+            <li style="--v:90%"><span data-i18n="hero.mock.scores.3"></span><i></i></li>
+            <li style="--v:84%"><span data-i18n="hero.mock.scores.4"></span><i></i></li>
+          </ul>
+          <p class="sc-verdict" data-i18n="hero.mock.verdict"></p>
         </figure>
       </div>
     </section>
 
-    <!-- 6. Request form -->
+    <!-- 2. Trust strip: the roles we fill, or client logos once settings.json has "partnerLogos" -->
+    <section class="strip" id="strip">
+      <div class="wide strip-inner">
+        <p class="strip-label" id="strip-label" data-i18n="strip.roles"></p>
+        <ul id="strip-list"></ul>
+      </div>
+    </section>
+
+    <!-- 3. Benefits: bento grid -->
+    <section class="section" id="why">
+      <div class="wide">
+        <p class="overline" data-i18n="why.kicker"></p>
+        <h2 class="title" data-i18n="why.title"></h2>
+        <div class="bento">
+          <article class=""><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12"/><path d="M15 10.5l6-3v9l-6-3"/></svg><h3 data-i18n="why.cards.1.title"></h3><p data-i18n="why.cards.1.text"></p></article>
+          <article class=""><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/></svg><h3 data-i18n="why.cards.2.title"></h3><p data-i18n="why.cards.2.text"></p></article>
+          <article class="wide-tile"><div class="compare"><ul><li style="--v:88%"><span data-i18n="why.compare.names.0"></span><i></i><b data-i18n="why.compare.values.0"></b></li><li style="--v:82%"><span data-i18n="why.compare.names.1"></span><i></i><b data-i18n="why.compare.values.1"></b></li><li style="--v:76%"><span data-i18n="why.compare.names.2"></span><i></i><b data-i18n="why.compare.values.2"></b></li></ul><small data-i18n="why.compare.note"></small></div><h3 data-i18n="why.cards.0.title"></h3><p data-i18n="why.cards.0.text"></p></article>
+          <article class="wide-tile"><ul class="setups"><li data-i18n="options.workSetup.0.label"></li><li data-i18n="options.workSetup.1.label"></li><li data-i18n="options.workSetup.2.label"></li></ul><h3 data-i18n="why.cards.3.title"></h3><p data-i18n="why.cards.3.text"></p></article>
+          <article class=""><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6 7.5V19l-4 2v-8.500z"/></svg><h3 data-i18n="why.cards.4.title"></h3><p data-i18n="why.cards.4.text"></p></article>
+          <article class=""><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><h3 data-i18n="why.cards.5.title"></h3><p data-i18n="why.cards.5.text"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. How it works: three steps -->
+    <section class="section" id="how">
+      <div class="wide">
+        <p class="overline" data-i18n="how.kicker"></p>
+        <h2 class="title" data-i18n="how.title"></h2>
+        <ol class="steps">
+          <li><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9.5 12h6M9.5 16h6"/></svg><h3><b>1</b><span data-i18n="how.steps.0.title"></span></h3><p data-i18n="how.steps.0.text"></p></li>
+          <li><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M16 11l2 2 4-4"/></svg><h3><b>2</b><span data-i18n="how.steps.1.title"></span></h3><p data-i18n="how.steps.1.text"></p></li>
+          <li><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.500l5.5 5.500L20 7"/></svg><h3><b>3</b><span data-i18n="how.steps.2.title"></span></h3><p data-i18n="how.steps.2.text"></p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Pricing. To show real prices, change "price" and "unit" in content/en.json and ar.json -->
+    <section class="section" id="pricing">
+      <div class="wide">
+        <p class="overline" data-i18n="pricing.kicker"></p>
+        <h2 class="title" data-i18n="pricing.title"></h2>
+        <p class="body" data-i18n="pricing.sub"></p>
+        <div class="plans">
+          <article class="plan">
+            <p class="plan-name"><span data-i18n="pricing.plans.0.name"></span></p>
+            <p class="plan-price"><span data-i18n="pricing.plans.0.price"></span> <small data-i18n="pricing.plans.0.unit"></small></p>
+            <p class="plan-for" data-i18n="pricing.plans.0.for"></p>
+            <a class="btn btn-block" href="#forms" data-goto="company" data-i18n="pricing.cta"></a>
+            <ul><li data-i18n="pricing.plans.0.features.0"></li><li data-i18n="pricing.plans.0.features.1"></li><li data-i18n="pricing.plans.0.features.2"></li><li data-i18n="pricing.plans.0.features.3"></li></ul>
+          </article>
+          <article class="plan plan-hot">
+            <p class="plan-name"><span data-i18n="pricing.plans.1.name"></span><em data-i18n="pricing.recommended"></em></p>
+            <p class="plan-price"><span data-i18n="pricing.plans.1.price"></span> <small data-i18n="pricing.plans.1.unit"></small></p>
+            <p class="plan-for" data-i18n="pricing.plans.1.for"></p>
+            <a class="btn btn-solid btn-block" href="#forms" data-goto="company" data-i18n="pricing.cta"></a>
+            <ul><li data-i18n="pricing.plans.1.features.0"></li><li data-i18n="pricing.plans.1.features.1"></li><li data-i18n="pricing.plans.1.features.2"></li></ul>
+          </article>
+          <article class="plan">
+            <p class="plan-name"><span data-i18n="pricing.plans.2.name"></span></p>
+            <p class="plan-price"><span data-i18n="pricing.plans.2.price"></span> <small data-i18n="pricing.plans.2.unit"></small></p>
+            <p class="plan-for" data-i18n="pricing.plans.2.for"></p>
+            <a class="btn btn-block" href="#forms" data-goto="company" data-i18n="pricing.cta"></a>
+            <ul><li data-i18n="pricing.plans.2.features.0"></li><li data-i18n="pricing.plans.2.features.1"></li><li data-i18n="pricing.plans.2.features.2"></li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Testimonials (hidden until settings.json "showProof" is true) -->
+    <section class="section" id="proof" hidden>
+      <div class="wide">
+        <p class="overline" data-i18n="proof.kicker"></p>
+        <h2 class="title" data-i18n="proof.title"></h2>
+        <ul class="quotes" id="quotes" tabindex="0" data-i18n-attr="aria-label:proof.title"></ul>
+        <p class="quote-nav" id="quote-nav">
+          <button type="button" class="btn btn-sm" data-move="-1" data-i18n="proof.prev"></button>
+          <button type="button" class="btn btn-sm" data-move="1" data-i18n="proof.next"></button>
+        </p>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="narrow">
+        <p class="overline" data-i18n="faq.kicker"></p>
+        <h2 class="title" data-i18n="faq.title"></h2>
+        <div class="faq" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 8. Request form -->
     <section class="section" id="forms">
       <div class="narrow">
         <p class="overline" data-i18n="forms.kicker"></p>
@@ -221,7 +292,7 @@
       </div>
     </section>
 
-    <!-- 7. Final call to action: sunrise -->
+    <!-- 9. Final call to action: sunrise -->
     <section class="final" id="talk">
       <div class="wide final-inner">
         <p class="overline" data-i18n="finalCta.kicker"></p>
@@ -232,15 +303,47 @@
   </main>
 
   <footer class="footer">
-    <div class="wide footer-inner">
-      <p data-i18n="footer.location"></p>
-      <p class="footer-links">
-        <a href="candidates.html" data-i18n="nav.candidates"></a>
-        <a href="#" data-link="email" data-i18n="footer.contact"></a>
-        <a href="#" data-link="linkedin" target="_blank" rel="noopener" data-i18n="footer.linkedin"></a>
-      </p>
-      <p class="credit" data-i18n="footer.credit"></p>
-      <p data-i18n="footer.copyright"></p>
+    <div class="wide">
+      <div class="footer-cols">
+        <div>
+          <p class="footer-brand" data-i18n="footer.location"></p>
+          <p data-i18n="footer.tagline"></p>
+          <p><a href="#" data-link="email" data-i18n="footer.contact"></a></p>
+          <p><a class="social" href="#" data-link="linkedin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v11H4zM6 3.800a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.400zM10 9h3.800v1.600c.6-1 1.9-1.9 3.7-1.9 3.5 0 4.5 2.1 4.5 5.300v6h-4v-5.400c0-1.5-.3-2.7-1.9-2.700S14 13.1 14 14.600V20h-4z"/></svg><span data-i18n="footer.linkedin"></span></a></p>
+        </div>
+        <nav aria-labelledby="f-menu">
+          <h2 id="f-menu" data-i18n="footer.menu"></h2>
+          <a href="#why" data-i18n="nav.benefits"></a>
+          <a href="#how" data-i18n="nav.how"></a>
+          <a href="#pricing" data-i18n="nav.pricing"></a>
+          <a href="#proof" data-i18n="nav.proof" data-needs-proof hidden></a>
+          <a href="#faq" data-i18n="nav.faq"></a>
+          <a href="candidates.html" data-i18n="nav.candidates"></a>
+        </nav>
+        <nav aria-labelledby="f-legal" data-group="legal">
+          <h2 id="f-legal" data-i18n="footer.legal"></h2>
+          <a href="#" data-link="privacy" data-i18n="footer.privacy"></a>
+        </nav>
+        <div class="news">
+          <h2 data-i18n="footer.newsTitle"></h2>
+          <p data-i18n="footer.newsText"></p>
+          <form id="form-news" data-form-type="newsletter" novalidate>
+            <div class="hp" aria-hidden="true"><label for="n-hp">Website URL</label><input id="n-hp" name="website_url" type="text" tabindex="-1" autocomplete="off"></div>
+            <div class="field">
+              <label for="n-email" data-i18n="footer.newsLabel"></label>
+              <input id="n-email" name="email" type="email" autocomplete="email" inputmode="email" dir="ltr" required data-validate="email">
+              <p class="field-error" id="n-email-err"></p>
+            </div>
+            <p class="form-status" role="alert"></p>
+            <button type="submit" class="btn btn-block" data-i18n="footer.newsButton" data-label="footer.newsButton"></button>
+          </form>
+          <p class="success news-ok" hidden tabindex="-1" role="status" data-i18n="footer.newsSuccess"></p>
+        </div>
+      </div>
+      <div class="footer-end">
+        <p data-i18n="footer.copyright"></p>
+        <p class="credit" data-i18n="footer.credit"></p>
+      </div>
     </div>
   </footer>
 

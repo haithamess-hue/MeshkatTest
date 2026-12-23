@@ -10,7 +10,13 @@
     "langSwitchLabel": "Switch to Arabic",
     "logoAlt": "Meshkat — home",
     "candidates": "For candidates",
-    "companies": "For companies"
+    "companies": "For companies",
+    "menu": "Menu",
+    "benefits": "Benefits",
+    "how": "How it works",
+    "proof": "Testimonials",
+    "pricing": "Pricing",
+    "faq": "FAQ"
   },
   "hero": {
     "eyebrow": "Vetted product talent",
@@ -39,7 +45,8 @@
       "verdict": "✓ Recommended — ready to meet",
       "caption": "What you get for every candidate (example)."
     },
-    "scroll": "Scroll down"
+    "scroll": "Scroll down",
+    "proof": "Every candidate interviewed and scored"
   },
   "how": {
     "kicker": "3 steps",
@@ -78,15 +85,43 @@
       {
         "title": "Hired for how you work",
         "text": "On-site, hybrid or remote. We find people who fit the way your team works."
+      },
+      {
+        "title": "No pipeline to build",
+        "text": "Skip building your own sourcing and screening from scratch."
+      },
+      {
+        "title": "A reply in 1 working day",
+        "text": "No weeks of silence. You hear from us fast either way."
       }
     ],
-    "kicker": "What you get"
+    "kicker": "What you get",
+    "compare": {
+      "names": [
+        "Candidate A",
+        "Candidate B",
+        "Candidate C"
+      ],
+      "values": [
+        "4.4",
+        "4.1",
+        "3.8"
+      ],
+      "note": "Example scores"
+    }
   },
   "proof": {
     "title": "What clients say",
-    "quote": "[PLACEHOLDER] Add an approved client quote here.",
-    "name": "[PLACEHOLDER] Name",
-    "role": "[PLACEHOLDER] Role, Company"
+    "kicker": "Testimonials",
+    "prev": "Previous",
+    "next": "Next",
+    "items": [
+      {
+        "quote": "[PLACEHOLDER] Add an approved client quote here.",
+        "name": "[PLACEHOLDER] Name",
+        "role": "[PLACEHOLDER] Role, Company"
+      }
+    ]
   },
   "forms": {
     "title": "Tell us who you need",
@@ -261,38 +296,18 @@
     "contact": "Email us",
     "linkedin": "LinkedIn",
     "copyright": "© {year} Meshkat. All rights reserved.",
-    "credit": "Space photos: NASA · Galaxy: NASA/ESA Hubble"
+    "credit": "Space photos: NASA · Galaxy: NASA/ESA Hubble",
+    "tagline": "Vetted product talent for startups.",
+    "menu": "Menu",
+    "legal": "Legal",
+    "privacy": "Privacy policy",
+    "newsTitle": "Newsletter",
+    "newsLabel": "Your email",
+    "newsText": "Short notes on hiring product people.",
+    "newsButton": "Subscribe",
+    "newsSuccess": "Thanks, you're on the list."
   },
   "fallback": "This page needs JavaScript to load. Please refresh, or try another browser.",
-  "stats": {
-    "items": [
-      {
-        "value": "2",
-        "unit": "min",
-        "label": "To brief us"
-      },
-      {
-        "value": "3",
-        "unit": "",
-        "label": "Vetted candidates"
-      },
-      {
-        "value": "5",
-        "unit": "",
-        "label": "Areas scored"
-      },
-      {
-        "value": "1",
-        "unit": "day",
-        "label": "To hear back"
-      }
-    ]
-  },
-  "overview": {
-    "kicker": "The scorecard",
-    "title": "Measured before you meet",
-    "text": "Every candidate is interviewed on video and rated on the same five areas: product sense, execution, data and metrics, communication and leadership. You compare scores side by side, not CVs."
-  },
   "candidatesMeta": {
     "title": "Meshkat — For product builders",
     "description": "Product managers, designers and engineers: share your profile with Meshkat to be considered for startup roles."
@@ -358,6 +373,79 @@
       {
         "value": "Just exploring",
         "label": "Just exploring"
+      }
+    ]
+  },
+  "strip": {
+    "roles": "Roles we fill",
+    "logos": "Trusted by teams at"
+  },
+  "pricing": {
+    "kicker": "Pricing",
+    "title": "Pick how many people you need",
+    "sub": "The price depends on the role and level, so we quote each request. Send yours and we reply within 1 working day.",
+    "recommended": "Recommended",
+    "cta": "Get a quote",
+    "plans": [
+      {
+        "name": "One hire",
+        "price": "1 role",
+        "unit": "",
+        "for": "You have one seat to fill.",
+        "features": [
+          "3 vetted candidates",
+          "A recorded interview for each one",
+          "The same 5-part scorecard",
+          "We handle the follow-up"
+        ]
+      },
+      {
+        "name": "Team",
+        "price": "2–4 roles",
+        "unit": "",
+        "for": "You are building a product team.",
+        "features": [
+          "Everything in One hire, for each role",
+          "Product, design and engineering together",
+          "One quote for all your roles"
+        ]
+      },
+      {
+        "name": "Scale",
+        "price": "5+ roles",
+        "unit": "",
+        "for": "You just raised and need to grow.",
+        "features": [
+          "Everything in Team",
+          "A call to plan which roles come first",
+          "On-site, hybrid and remote roles together"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Questions founders ask",
+    "items": [
+      {
+        "q": "What do I get for each candidate?",
+        "a": "A recorded video interview and a score from 1 to 5 in five areas: product sense, execution, data and metrics, communication, and leadership. You can compare people side by side before you book a call."
+      },
+      {
+        "q": "How do I start?",
+        "a": "Fill in the form below. It takes about 2 minutes. We reply within 1 working day."
+      },
+      {
+        "q": "Which roles do you hire for?",
+        "a": "Product managers, designers and engineers. That includes UX research, frontend, backend, full-stack, mobile and AI roles. If yours is not in the list, choose “Other” and type it."
+      },
+      {
+        "q": "Can you find remote people?",
+        "a": "Yes. Tell us if the role is on-site, hybrid or remote, and we look for people who want to work that way."
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "It depends on the role, the level and how many people you need. Send us the role and we will reply with a quote."
       }
     ]
   }

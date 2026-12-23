@@ -130,6 +130,8 @@
       });
     });
 
+    renderLists();
+
     // error messages already on screen switch language too
     document.querySelectorAll('.field-error[data-key]').forEach(function (el) {
       el.textContent = t(el.getAttribute('data-key'));
@@ -163,6 +165,84 @@
     });
   }
 
+  /* ---------- lists whose length can change: roles or logos, testimonials, FAQ ---------- */
+  function make(tag, text, className) {
+    var el = document.createElement(tag);
+    if (text) el.textContent = text;
+    if (className) el.className = className;
+    return el;
+  }
+  function fill(id, items, build) {
+    var box = document.getElementById(id);
+    if (!box) return;
+    box.textContent = '';
+    (items || []).forEach(function (item) { box.appendChild(build(item)); });
+  }
+  function renderLists() {
+    var logos = state.settings.partnerLogos || [];
+    var label = document.getElementById('strip-label');
+    if (label) {
+      label.setAttribute('data-i18n', logos.length ? 'strip.logos' : 'strip.roles');
+      label.textContent = t(label.getAttribute('data-i18n'));
+    }
+    if (logos.length) {
+      fill('strip-list', logos, function (logo) {
+        var li = make('li'), img = make('img');
+        img.src = logo.image;
+        img.alt = logo.name;
+        li.appendChild(img);
+        return li;
+      });
+    } else {
+      // the first nine roles of the form's dropdown
+      fill('strip-list', (get(state.content, 'options.roleTypes') || []).slice(0, 9), function (role) {
+        return make('li', role.label);
+      });
+    }
+
+    fill('quotes', get(state.content, 'proof.items'), function (item) {
+      var li = make('li'), who = make('p', '', 'quote-who');
+      who.appendChild(make('strong', item.name));
+      who.appendChild(make('span', item.role));
+      li.appendChild(make('blockquote', item.quote));
+      li.appendChild(who);
+      return li;
+    });
+
+    // keep open answers open when the language changes
+    var open = Array.prototype.map.call(document.querySelectorAll('#faq-list details'), function (d) { return d.open; });
+    var n = 0;
+    fill('faq-list', get(state.content, 'faq.items'), function (item) {
+      var d = make('details');
+      d.open = open.length ? !!open[n] : n === 0;
+      n += 1;
+      d.appendChild(make('summary', item.q));
+      d.appendChild(make('p', item.a));
+      return d;
+    });
+  }
+
+  function setupMenuAndQuotes() {
+    var menu = document.getElementById('menu');
+    if (menu) {
+      document.addEventListener('click', function (e) {
+        if (!menu.contains(e.target) || e.target.closest('#menu a')) menu.open = false;
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+      });
+    }
+    var quotes = document.getElementById('quotes');
+    if (quotes) {
+      document.getElementById('quote-nav').addEventListener('click', function (e) {
+        var b = e.target.closest('[data-move]');
+        if (!b || !quotes.firstElementChild) return;
+        var step = quotes.firstElementChild.offsetWidth + 16;
+        quotes.scrollBy({ left: step * Number(b.getAttribute('data-move')) * (root.dir === 'rtl' ? -1 : 1), behavior: 'smooth' });
+      });
+    }
+  }
+
   function applySettings() {
     var s = state.settings;
 
@@ -186,8 +266,15 @@
       else a.hidden = true;
     });
 
-    var proof = document.getElementById('proof');
-    if (proof) proof.hidden = s.showProof !== true;
+    document.querySelectorAll('[data-link="privacy"]').forEach(function (a) {
+      if (isSet(s.privacyUrl)) a.href = s.privacyUrl;
+      else a.closest('[data-group]').hidden = true;
+    });
+
+    document.querySelectorAll('#proof, [data-needs-proof]').forEach(function (el) {
+      el.hidden = s.showProof !== true;
+    });
+    renderLists(); // logos come from the settings
   }
 
   /* ---------- "Hire talent" buttons ---------- */
@@ -377,6 +464,7 @@
   function start() {
     setupGoto();
     setupOther();
+    setupMenuAndQuotes();
     document.querySelectorAll('form[data-form-type]').forEach(setupForm);
     document.getElementById('lang-switch').addEventListener('click', function () {
       setLanguage(state.lang === 'en' ? 'ar' : 'en').catch(function (err) {

@@ -1,6 +1,11 @@
 # Meshkat — landing page (MVP)
 
-One page for **companies who want to hire** product people. It works in English and Arabic, has one request form, and sends every answer to a Google Sheet and to your email.
+Two pages, in English and Arabic:
+
+- `index.html` is for **companies who want to hire**. Order: navigation, hero, roles strip, benefits, how it works, pricing, testimonials (hidden for now), FAQ, request form, final call to action, footer with newsletter.
+- `candidates.html` is for **product people** who want to submit a profile.
+
+All three forms (company, candidate, newsletter) go to the `formEndpoint` in `content/settings.json`. It is set to Formspree today. The Google Sheet setup below is an alternative.
 
 ---
 
@@ -13,9 +18,9 @@ One page for **companies who want to hire** product people. It works in English 
 | `content/settings.json` | Calendar link, form link, contact email, LinkedIn, show/hide proof | **Yes** |
 | `backend/Code.gs` | The code that saves form answers to Google Sheets and emails you | Only the 2 lines at the top |
 | `assets/style.css` | Design. Colors are at the very top | Only if you change colors |
-| `assets/logo.svg`, `assets/favicon.svg` | Placeholder logo and browser-tab icon | Replace with the final logo |
+| `assets/icon-512.png`, `assets/favicon-*.png` | Logo in the top bar and browser-tab icons | Only if the logo changes |
 | `assets/og-image.png` | Picture shown when the link is shared on WhatsApp, LinkedIn and similar apps | Replace when the brand is final |
-| `index.html`, `assets/app.js` | Page structure and behaviour | No |
+| `index.html`, `candidates.html`, `assets/app.js` | Page structure and behaviour | No |
 
 ---
 
@@ -35,18 +40,24 @@ One page for **companies who want to hire** product people. It works in English 
 Open `content/settings.json`:
 
 ```json
-"formEndpoint": "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE",
+"formEndpoint": "https://formspree.io/f/...",
 "calendarUrl":  "PASTE_YOUR_CALENDAR_LINK_HERE",
 "contactEmail": "PASTE_YOUR_CONTACT_EMAIL_HERE",
 "linkedinUrl":  "PASTE_YOUR_LINKEDIN_PAGE_URL_HERE",
-"showProof": false
+"showProof": false,
+"privacyUrl": "PASTE_YOUR_PRIVACY_POLICY_URL_HERE",
+"partnerLogos": []
 ```
 
 - While a value still starts with `PASTE_`, the page plays it safe:
   - **Form link not set**: the form shows a polite "not connected yet" message instead of losing the answer.
   - **Calendar not set**: the "Book a call" buttons take people to the company form instead.
   - **Email or LinkedIn not set**: that footer link is hidden.
-- `showProof`: set it to `true` only after a client approves their name and quote. Then fill in `proof` in both language files.
+- `privacyUrl`: the "Legal" column in the footer is hidden until this is set.
+- **Testimonials:** fill in `proof` → `items` in both language files (add as many as you like), then set `showProof` to `true`. The section and its menu link appear. Only use quotes the client approved.
+- **Client logos:** put the image files in `assets/`, then list them. The strip under the hero switches from "Roles we fill" to "Trusted by teams at". Use light logos, and only with the client's permission:
+  `"partnerLogos": [{ "name": "Client name", "image": "assets/client.png" }]`
+- **Prices:** in both language files, `pricing` → `plans` → `price` and `unit`. For example `"price": "$1,000", "unit": "per hire"`. Today the cards show the number of roles and a "Get a quote" button.
 
 ## Language links
 
@@ -114,7 +125,7 @@ Then open <http://localhost:8000>.
 
 ## Before launch (every placeholder)
 
-- [ ] **Form link**: `content/settings.json` → `formEndpoint` (see "Connect the forms")
+- [ ] **Form link**: set to Formspree. Send each of the three forms once from the live site to check they arrive
 - [ ] **Alert email**: `backend/Code.gs` → `NOTIFY_EMAIL`
 - [ ] **Sheet ID**: `backend/Code.gs` → `SHEET_ID`
 - [ ] **Calendar link** (Calendly / Cal.com / Google Calendar): `settings.json` → `calendarUrl`
@@ -122,9 +133,10 @@ Then open <http://localhost:8000>.
 - [ ] **LinkedIn link** for the footer: `settings.json` → `linkedinUrl`
 - [ ] **Final headline**: pick from the 3 options in `hero.headlineOptions` (move it to the top, in both languages)
 - [ ] **Native review of the Arabic copy**: all of `content/ar.json` (written in natural modern Arabic, but not yet reviewed by a native editor)
-- [ ] **Client proof**: kept hidden (`showProof: false`). To show it, get approval, fill in `proof` in both files, and set `showProof` to `true`. Never use invented quotes.
-- [ ] **Logo**: replace `assets/logo.svg`, `assets/favicon.svg`, `assets/favicon-32.png` and `assets/apple-touch-icon.png`
-- [ ] **Brand colors**: the top of `assets/style.css` (dark mode: near-black page `#09090b`, light text, white buttons and an amber `#f59e0b` accent)
+- [ ] **Prices**: decide them and fill in `pricing` in both language files
+- [ ] **Client proof and logos**: hidden until you have approved quotes and logos (see "How to change settings")
+- [ ] **Privacy policy**: the page collects names and emails, so publish one and set `privacyUrl`
+- [ ] **Brand colors**: the top of `assets/style.css` (black page, light text, pale blue `#9cc9ff` accent)
 - [ ] **Example scorecard in the hero**: `hero.mock` in both language files. Change the 5 score names (`scores`) to match your real 5-part scorecard. The candidate shown is a made-up **example** and is labelled "Example" on the page; keep it that way, or swap in a real candidate only with their permission. Bar lengths are set in `index.html` (`--v:92%` etc.).
 - [ ] **Share image**: replace `assets/og-image.png` (1200×630) with the final brand
 - [ ] **Domain name**: connect it in Netlify or Vercel. After that, in `index.html` change `content="assets/og-image.png"` to the full address, for example `content="https://meshkat.co/assets/og-image.png"`, so the share picture works everywhere.
