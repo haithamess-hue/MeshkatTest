@@ -382,45 +382,18 @@
   },
   "pricing": {
     "kicker": "Pricing",
-    "title": "Pick how many people you need",
+    "title": "One price for every role",
     "sub": "You pay 10% of the person's yearly salary for each hire. For example, a $50,000 salary means a $5,000 fee.",
-    "recommended": "Recommended",
     "cta": "Send your role",
-    "plans": [
-      {
-        "name": "One hire",
-        "price": "10%",
-        "unit": "of yearly salary, per hire",
-        "for": "1 role. You have one seat to fill.",
-        "features": [
-          "3 vetted candidates",
-          "A recorded interview for each one",
-          "The same 5-part scorecard",
-          "We handle the follow-up"
-        ]
-      },
-      {
-        "name": "Team",
-        "price": "10%",
-        "unit": "of yearly salary, per hire",
-        "for": "2–4 roles. You are building a product team.",
-        "features": [
-          "Everything in One hire, for each role",
-          "Product, design and engineering together",
-          "Every role scored on the same scorecard"
-        ]
-      },
-      {
-        "name": "Scale",
-        "price": "10%",
-        "unit": "of yearly salary, per hire",
-        "for": "5+ roles. You just raised and need to grow.",
-        "features": [
-          "Everything in Team",
-          "A call to plan which roles come first",
-          "On-site, hybrid and remote roles together"
-        ]
-      }
+    "price": "10%",
+    "unit": "of yearly salary, per hire",
+    "for": "It's the same whether you hire one person or a whole team.",
+    "includes": "For each role you get",
+    "features": [
+      "3 vetted candidates",
+      "A recorded interview for each one",
+      "The same 5-part scorecard",
+      "We handle the follow-up"
     ]
   },
   "faq": {

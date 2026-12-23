@@ -57,7 +57,7 @@ Open `content/settings.json`:
 - **Testimonials:** fill in `proof` → `items` in both language files (add as many as you like), then set `showProof` to `true`. The section and its menu link appear. Only use quotes the client approved.
 - **Client logos:** put the image files in `assets/`, then list them. The strip under the hero switches from "Roles we fill" to "Trusted by teams at". Use light logos, and only with the client's permission:
   `"partnerLogos": [{ "name": "Client name", "image": "assets/client.png" }]`
-- **Prices:** in both language files, `pricing` → `plans` → `price` and `unit`. Today every plan shows 10% of yearly salary per hire. If you change it, also change `pricing` → `sub` and the last answer in `faq`.
+- **Price:** in both language files, `pricing` → `price` and `unit`. Today it is 10% of yearly salary per hire. If you change it, also change `pricing` → `sub` and the last answer in `faq`.
 
 ## Language links
 

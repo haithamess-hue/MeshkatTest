@@ -147,34 +147,22 @@
       </div>
     </section>
 
-    <!-- 5. Pricing. To show real prices, change "price" and "unit" in content/en.json and ar.json -->
+    <!-- 5. Pricing. To change the price, edit "pricing" in content/en.json and ar.json -->
     <section class="section" id="pricing">
       <div class="wide">
         <p class="overline" data-i18n="pricing.kicker"></p>
         <h2 class="title" data-i18n="pricing.title"></h2>
         <p class="body" data-i18n="pricing.sub"></p>
-        <div class="plans">
-          <article class="plan">
-            <p class="plan-name"><span data-i18n="pricing.plans.0.name"></span></p>
-            <p class="plan-price"><span data-i18n="pricing.plans.0.price"></span> <small data-i18n="pricing.plans.0.unit"></small></p>
-            <p class="plan-for" data-i18n="pricing.plans.0.for"></p>
-            <a class="btn btn-block" href="#forms" data-goto="company" data-i18n="pricing.cta"></a>
-            <ul><li data-i18n="pricing.plans.0.features.0"></li><li data-i18n="pricing.plans.0.features.1"></li><li data-i18n="pricing.plans.0.features.2"></li><li data-i18n="pricing.plans.0.features.3"></li></ul>
-          </article>
-          <article class="plan plan-hot">
-            <p class="plan-name"><span data-i18n="pricing.plans.1.name"></span><em data-i18n="pricing.recommended"></em></p>
-            <p class="plan-price"><span data-i18n="pricing.plans.1.price"></span> <small data-i18n="pricing.plans.1.unit"></small></p>
-            <p class="plan-for" data-i18n="pricing.plans.1.for"></p>
-            <a class="btn btn-solid btn-block" href="#forms" data-goto="company" data-i18n="pricing.cta"></a>
-            <ul><li data-i18n="pricing.plans.1.features.0"></li><li data-i18n="pricing.plans.1.features.1"></li><li data-i18n="pricing.plans.1.features.2"></li></ul>
-          </article>
-          <article class="plan">
-            <p class="plan-name"><span data-i18n="pricing.plans.2.name"></span></p>
-            <p class="plan-price"><span data-i18n="pricing.plans.2.price"></span> <small data-i18n="pricing.plans.2.unit"></small></p>
-            <p class="plan-for" data-i18n="pricing.plans.2.for"></p>
-            <a class="btn btn-block" href="#forms" data-goto="company" data-i18n="pricing.cta"></a>
-            <ul><li data-i18n="pricing.plans.2.features.0"></li><li data-i18n="pricing.plans.2.features.1"></li><li data-i18n="pricing.plans.2.features.2"></li></ul>
-          </article>
+        <div class="plan">
+          <div>
+            <p class="plan-price"><span data-i18n="pricing.price"></span> <small data-i18n="pricing.unit"></small></p>
+            <p class="plan-for" data-i18n="pricing.for"></p>
+            <a class="btn btn-solid" href="#forms" data-goto="company" data-i18n="pricing.cta"></a>
+          </div>
+          <div>
+            <h3 data-i18n="pricing.includes"></h3>
+            <ul><li data-i18n="pricing.features.0"></li><li data-i18n="pricing.features.1"></li><li data-i18n="pricing.features.2"></li><li data-i18n="pricing.features.3"></li></ul>
+          </div>
         </div>
       </div>
     </section>
