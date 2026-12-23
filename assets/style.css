@@ -389,6 +389,7 @@ html[dir="rtl"] .compare i { background-position: right, 0 0; }
 .plan-price { font-family: var(--font-title); font-size: clamp(76px, 10vw, 128px); font-weight: 600; line-height: 1; }
 .plan-price small { display: block; margin-top: 10px; font-size: 24px; font-weight: 500; line-height: 1.3; }
 html[lang="ar"] .plan-price small { font-family: var(--font-ar); font-size: 21px; }
+.plan .plan-terms { margin-top: 18px; font-size: 20px; font-weight: 600; color: var(--glow); }
 .plan .plan-for { margin-top: 8px; color: #d4d7dc; }
 .plan .btn { margin-top: 28px; }
 .plan h3 { font-size: 22px; font-weight: 600; margin-bottom: 14px; }
