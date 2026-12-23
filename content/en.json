@@ -383,15 +383,15 @@
   "pricing": {
     "kicker": "Pricing",
     "title": "Pick how many people you need",
-    "sub": "The price depends on the role and level, so we quote each request. Send yours and we reply within 1 working day.",
+    "sub": "You pay 10% of the person's yearly salary for each hire. For example, a $50,000 salary means a $5,000 fee.",
     "recommended": "Recommended",
-    "cta": "Get a quote",
+    "cta": "Send your role",
     "plans": [
       {
         "name": "One hire",
-        "price": "1 role",
-        "unit": "",
-        "for": "You have one seat to fill.",
+        "price": "10%",
+        "unit": "of yearly salary, per hire",
+        "for": "1 role. You have one seat to fill.",
         "features": [
           "3 vetted candidates",
           "A recorded interview for each one",
@@ -401,20 +401,20 @@
       },
       {
         "name": "Team",
-        "price": "2–4 roles",
-        "unit": "",
-        "for": "You are building a product team.",
+        "price": "10%",
+        "unit": "of yearly salary, per hire",
+        "for": "2–4 roles. You are building a product team.",
         "features": [
           "Everything in One hire, for each role",
           "Product, design and engineering together",
-          "One quote for all your roles"
+          "Every role scored on the same scorecard"
         ]
       },
       {
         "name": "Scale",
-        "price": "5+ roles",
-        "unit": "",
-        "for": "You just raised and need to grow.",
+        "price": "10%",
+        "unit": "of yearly salary, per hire",
+        "for": "5+ roles. You just raised and need to grow.",
         "features": [
           "Everything in Team",
           "A call to plan which roles come first",
@@ -445,7 +445,7 @@
       },
       {
         "q": "How much does it cost?",
-        "a": "It depends on the role, the level and how many people you need. Send us the role and we will reply with a quote."
+        "a": "10% of the person's yearly salary for each hire. For example, if the salary is $50,000 a year, the fee is $5,000."
       }
     ]
   }

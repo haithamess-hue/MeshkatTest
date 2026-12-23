@@ -57,7 +57,7 @@ Open `content/settings.json`:
 - **Testimonials:** fill in `proof` → `items` in both language files (add as many as you like), then set `showProof` to `true`. The section and its menu link appear. Only use quotes the client approved.
 - **Client logos:** put the image files in `assets/`, then list them. The strip under the hero switches from "Roles we fill" to "Trusted by teams at". Use light logos, and only with the client's permission:
   `"partnerLogos": [{ "name": "Client name", "image": "assets/client.png" }]`
-- **Prices:** in both language files, `pricing` → `plans` → `price` and `unit`. For example `"price": "$1,000", "unit": "per hire"`. Today the cards show the number of roles and a "Get a quote" button.
+- **Prices:** in both language files, `pricing` → `plans` → `price` and `unit`. Today every plan shows 10% of yearly salary per hire. If you change it, also change `pricing` → `sub` and the last answer in `faq`.
 
 ## Language links
 
@@ -133,7 +133,6 @@ Then open <http://localhost:8000>.
 - [ ] **LinkedIn link** for the footer: `settings.json` → `linkedinUrl`
 - [ ] **Final headline**: pick from the 3 options in `hero.headlineOptions` (move it to the top, in both languages)
 - [ ] **Native review of the Arabic copy**: all of `content/ar.json` (written in natural modern Arabic, but not yet reviewed by a native editor)
-- [ ] **Prices**: decide them and fill in `pricing` in both language files
 - [ ] **Client proof and logos**: hidden until you have approved quotes and logos (see "How to change settings")
 - [ ] **Privacy policy**: the page collects names and emails, so publish one and set `privacyUrl`
 - [ ] **Brand colors**: the top of `assets/style.css` (black page, light text, pale blue `#9cc9ff` accent)
