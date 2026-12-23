@@ -309,10 +309,10 @@ html[lang="ar"] .nav-links a, html[lang="ar"] .menu nav a { font-family: var(--f
 .logos ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 56px; }
 .logos img { display: block; height: 32px; width: auto; }
 
-/* Pricing: one big number, like the numbers under the hero */
+/* Pricing: three tiers, each led by one big number */
 #pricing .body { margin-bottom: 32px; }
 .price .stat-label { margin-top: 8px; }
-.terms { margin: 20px 0 32px; font-size: 20px; font-weight: 500; }
+.terms { margin: 0; font-size: 20px; font-weight: 500; }
 .price ul { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
 .price li { padding: 16px 0; border-top: 1px solid var(--line); color: #c9ccd2; }
 
@@ -457,3 +457,14 @@ input:focus, select:focus, textarea:focus { border-color: rgba(255,255,255,.85);
   .topbar::before, .menu nav, .btn:not(.btn-solid):not(.btn-sm), .hero .btn:not(.btn-solid):not(:hover), .price, .panel, .quotes li { background: #1b1b1f; -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 .panel .req-note, .panel .opt { color: var(--muted); }
+
+/* Pricing tiers */
+.tiers { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 16px; }
+.tiers h3 { margin: 0 0 20px; font-size: 24px; font-weight: 600; }
+.tiers .stat { font-size: clamp(72px, 8vw, 104px); }
+.tiers .example { margin: 10px 0 28px; color: var(--muted); font-size: 16px; }
+.tiers-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; margin-top: 32px; }
+@media (min-width: 900px) { .tiers { grid-template-columns: repeat(3, 1fr); gap: 20px; } .tiers .price { padding: 32px; } }
+@supports (animation-timeline: view()) { .tiers > li { animation: rise both var(--ease); animation-timeline: view(); animation-range: entry 0% entry 45%; } }
+@media (prefers-reduced-motion: reduce) { .tiers > li { animation: none; } }
+.body, .terms { text-wrap: pretty; }

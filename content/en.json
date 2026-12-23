@@ -350,18 +350,44 @@
   },
   "pricing": {
     "kicker": "Pricing",
-    "title": "One price for every role",
-    "sub": "You pay 10% of the person's yearly salary for each hire. For example, a $50,000 salary means a $5,000 fee.",
+    "title": "Pick how deep we vet",
+    "sub": "Every role gets vetted candidates. The deeper we check them, the higher the fee.",
     "cta": "Send your role",
-    "price": "10%",
     "unit": "of yearly salary, per hire",
-    "features": [
-      "3 vetted candidates",
-      "A recorded interview for each one",
-      "A clear score for each one",
-      "We handle the follow-up"
-    ],
-    "terms": "Pay only when they join. Nothing up front."
+    "terms": "Pay only when they join. Nothing up front.",
+    "tiers": [
+      {
+        "name": "Standard vet",
+        "price": "15%",
+        "example": "$7,500 on a $50,000 salary",
+        "features": [
+          "3 vetted candidates",
+          "A recorded interview for each one",
+          "A clear score for each one",
+          "We handle the follow-up"
+        ]
+      },
+      {
+        "name": "Deep vet",
+        "price": "20%",
+        "example": "$10,000 on a $50,000 salary",
+        "features": [
+          "Everything in Standard",
+          "A live interview with our team",
+          "Written notes on strengths and risks"
+        ]
+      },
+      {
+        "name": "Full vet",
+        "price": "25%",
+        "example": "$12,500 on a $50,000 salary",
+        "features": [
+          "Everything in Deep",
+          "A practical task for your role",
+          "Reference checks"
+        ]
+      }
+    ]
   },
   "faq": {
     "kicker": "FAQ",
@@ -385,7 +411,7 @@
       },
       {
         "q": "How much does it cost?",
-        "a": "10% of the person's yearly salary for each hire. For example, if the salary is $50,000 a year, the fee is $5,000. You pay only when the person joins, and nothing up front."
+        "a": "15%, 20% or 25% of the person's yearly salary for each hire. It depends on how deep you want us to vet. For example, on a $50,000 salary the fee is $7,500, $10,000 or $12,500. You pay only when the person joins, and nothing up front."
       }
     ]
   },
