@@ -4,7 +4,7 @@
    Look: black and graphite, a full-screen opening over a
    planet horizon, a narrow technical typeface in capitals,
    big thin numbers, hairline spec tables, line-drawn panels
-   and square outlined buttons. Change the colors here.
+   and rounded glass buttons, fields and panels (see "Glass"). Change the colors here.
    ========================================================= */
 :root {
   color-scheme: dark;
@@ -65,7 +65,7 @@ html[lang="ar"] .overline { font-family: var(--font-ar); letter-spacing: 0; font
 html[lang="ar"] .body { font-weight: 400; }
 .note { color: var(--faint); font-size: 14px; }
 
-/* ---------- Buttons: square, outlined, capitals ---------- */
+/* ---------- Buttons: capitals (shape and material: see "Glass") ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 52px; padding: 14px 32px;
@@ -285,14 +285,8 @@ html[lang="ar"] .nav-link { font-family: var(--font-ar); letter-spacing: 0; }
 @media (min-width: 640px) { .nav-link { display: inline-block; } }
 .credit { text-transform: none; letter-spacing: .02em; }
 
-/* Top-bar logo: the full square logo image, exactly as designed */
-/* The square's empty edges are the same color as the bar, so we show it larger and
-   trim only the invisible top and bottom: the word "Meshkat" gets bigger, the bar stays slim. */
-.logo img.logo-square { width: 112px; height: 72px; object-fit: cover; object-position: center; margin-inline-start: -20px; }
-@media (min-width: 640px) {
-  :root { --topbar-h: 88px; }
-  .logo img.logo-square { width: 144px; height: 88px; margin-inline-start: -25px; }
-}
+.logo img.logo-word { width: 84px; height: auto; }
+@media (min-width: 640px) { :root { --topbar-h: 88px; } .logo img.logo-word { width: 100px; } }
 
 /* =========================================================
    Company page: navigation, logos, pricing, testimonials, FAQ
@@ -387,3 +381,76 @@ html[lang="ar"] .hero-title { font-size: clamp(38px, 6vw, 84px); }
     linear-gradient(to bottom, transparent 82%, #000),
     radial-gradient(ellipse max(450px, 42vw) 290px at 50% 74%, rgba(245,158,11,.18), transparent);
 }
+
+/* =========================================================
+   Glass: rounded, see-through surfaces with a bright rim.
+   Change the roundness and the material here.
+   ========================================================= */
+:root {
+  --r-panel: 32px; --r-field: 16px; --r-pill: 999px;
+  --glass: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.045) 45%, rgba(255,255,255,.08));
+  --rim:
+    inset 0 1px 0 rgba(255,255,255,.42),
+    inset 1px 0 0 rgba(255,255,255,.12),
+    inset -1px 0 0 rgba(255,255,255,.12),
+    inset 0 -1px 0 rgba(255,255,255,.18),
+    inset 0 10px 22px -14px rgba(255,255,255,.35);
+  --blur: blur(18px) saturate(170%);
+}
+
+/* Top bar: a floating glass pill. The glass is on ::before so the phone menu can blur the page too. */
+.topbar { top: 12px; background: none; pointer-events: none; }
+.topbar-inner { position: relative; pointer-events: auto; width: calc(100% - 24px); max-width: 1232px; height: 60px; padding-inline: 24px 10px; }
+.topbar-inner::before, .menu nav {
+  background: linear-gradient(rgba(255,255,255,.09), rgba(255,255,255,.02)), rgba(14,14,17,.68);
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+  box-shadow: var(--rim), 0 12px 36px rgba(0,0,0,.4);
+}
+.topbar-inner::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--r-pill); }
+.menu nav { top: 62px; inset-inline-end: -10px; border: 0; border-radius: 24px; background-color: rgba(14,14,17,.86); }
+.menu nav a, .nav-links a { border-radius: var(--r-pill); }
+.menu nav a { padding: 12px 16px; }
+.nav-links a:hover, .menu nav a:hover, .lang-switch:hover { color: var(--ink); background: rgba(255,255,255,.1); }
+.lang-switch { border-radius: var(--r-pill); }
+
+/* Buttons */
+.btn, .hero .btn:not(.btn-solid):not(:hover) {
+  border: 0; border-radius: var(--r-pill); background: var(--glass);
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+  box-shadow: var(--rim), 0 8px 24px rgba(0,0,0,.28);
+}
+.btn { transition: transform .25s var(--ease), background-color .25s var(--ease), box-shadow .25s var(--ease); }
+.btn:hover { color: var(--ink); background: var(--glass), rgba(255,255,255,.12); transform: translateY(-1px); }
+.btn:active { transform: scale(.97); }
+.btn-solid, .btn-solid:hover {
+  color: #0b0b0d; background: linear-gradient(#fff, #dfe1e6);
+  box-shadow: inset 0 1px 0 #fff, inset 0 -8px 16px -10px rgba(20,22,30,.3), 0 8px 28px rgba(255,255,255,.12);
+}
+.btn-solid:hover { background: #fff; }
+.topbar .btn { -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: var(--rim); }
+
+/* Panels: price and request form, with a soft warm light behind for the glass to catch */
+#pricing, #forms { overflow: hidden; background:
+  radial-gradient(ellipse 620px 420px at 50% 55%, rgba(245,158,11,.10), transparent),
+  linear-gradient(#000, var(--graphite) 50%, #000); }
+.price, .panel, .quotes li {
+  padding: 28px 22px; border: 0; border-radius: var(--r-panel); background: var(--glass);
+  box-shadow: var(--rim), 0 24px 64px rgba(0,0,0,.4);
+}
+.price ul { border-bottom: 0; }
+.price li:last-child { padding-bottom: 0; }
+
+/* Fields */
+input[type="text"], input[type="email"], input[type="url"], select, textarea, .check {
+  border-color: rgba(255,255,255,.2); border-radius: var(--r-field); background-color: rgba(0,0,0,.28);
+  box-shadow: inset 0 2px 6px rgba(0,0,0,.35);
+}
+input[type="text"], input[type="email"], input[type="url"], select, textarea { padding-inline-start: 16px; }
+input:focus, select:focus, textarea:focus { border-color: rgba(255,255,255,.85); box-shadow: 0 0 0 4px rgba(255,255,255,.12); }
+.faq summary, .scroll-cue, .menu summary { border-radius: 12px; }
+
+@media (min-width: 900px) { .price, .panel { padding: 44px; } }
+@media (prefers-reduced-transparency: reduce) {
+  .topbar-inner::before, .menu nav, .btn:not(.btn-solid), .hero .btn:not(.btn-solid):not(:hover), .price, .panel, .quotes li { background: #1b1b1f; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+.panel .req-note, .panel .opt { color: var(--muted); }

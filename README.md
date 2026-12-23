@@ -18,7 +18,8 @@ All three forms (company, candidate, newsletter) go to the `formEndpoint` in `co
 | `content/settings.json` | Calendar link, form link, contact email, LinkedIn, show/hide proof | **Yes** |
 | `backend/Code.gs` | The code that saves form answers to Google Sheets and emails you | Only the 2 lines at the top |
 | `assets/style.css` | Design. Colors are at the very top | Only if you change colors |
-| `assets/icon-512.png`, `assets/favicon-*.png` | Logo in the top bar and browser-tab icons | Only if the logo changes |
+| `assets/logo-word.png` | Logo in the top bar (see-through background) | Only if the logo changes |
+| `assets/icon-512.png`, `assets/favicon-*.png` | Browser-tab icons | Only if the logo changes |
 | `assets/og-image.png` | Picture shown when the link is shared on WhatsApp, LinkedIn and similar apps | Replace when the brand is final |
 | `index.html`, `candidates.html`, `assets/app.js` | Page structure and behaviour | No |
 
