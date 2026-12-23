@@ -267,6 +267,41 @@
     renderLists(); // logos come from the settings
   }
 
+  /* ---------- "I'm hiring" / "I'm looking for a job" tabs ----------
+     All tabs on the page move together. Parts marked data-for="company" or data-for="candidate"
+     show only on their side. Add ?for=candidate to a link to open the page on the candidate side. */
+  function selectTab(side) {
+    if (!document.querySelector('[data-tab="' + side + '"]')) return;
+    document.querySelectorAll('[data-tab]').forEach(function (tab) {
+      var on = tab.getAttribute('data-tab') === side;
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+    });
+    document.querySelectorAll('[data-for]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-for') !== side;
+    });
+  }
+  function setupTabs() {
+    document.querySelectorAll('[data-tab]').forEach(function (tab) {
+      // keep the clicked tabs in place while the parts around them change height
+      function choose(target) {
+        var before = target.getBoundingClientRect().top;
+        selectTab(target.getAttribute('data-tab'));
+        window.scrollBy({ top: target.getBoundingClientRect().top - before, behavior: 'instant' });
+      }
+      tab.addEventListener('click', function () { choose(tab); });
+      tab.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+        e.preventDefault();
+        var other = tab.nextElementSibling || tab.previousElementSibling;
+        choose(other);
+        other.focus({ preventScroll: true });
+      });
+    });
+    var side = new URLSearchParams(location.search).get('for');
+    if (side === 'candidate' || side === 'company') selectTab(side);
+  }
+
   /* ---------- "Hire talent" buttons ---------- */
   function setupGoto() {
     // Every [data-goto] button scrolls to this page's form
@@ -275,8 +310,9 @@
       if (!link) return;
       e.preventDefault();
       var forms = document.getElementById('forms');
-      var panel = forms && forms.querySelector('.panel');
       if (!forms) return;
+      selectTab(link.getAttribute('data-goto'));
+      var panel = forms.querySelector('.panel:not([hidden])');
       forms.scrollIntoView();
       if (panel) panel.focus({ preventScroll: true });
     });
@@ -452,6 +488,7 @@
 
   /* ---------- start ---------- */
   function start() {
+    setupTabs();
     setupGoto();
     setupOther();
     setupMenuAndQuotes();

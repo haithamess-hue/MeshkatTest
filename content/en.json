@@ -30,7 +30,6 @@
     "scroll": "Scroll down"
   },
   "how": {
-    "kicker": "3 steps",
     "title": "How it works",
     "steps": [
       {
@@ -437,5 +436,10 @@
         "label": "To hear back"
       }
     ]
+  },
+  "tabs": {
+    "label": "Choose your side",
+    "company": "I'm hiring",
+    "candidate": "I'm looking for a job"
   }
 }

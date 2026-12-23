@@ -58,6 +58,7 @@ Open `content/settings.json`:
 - **Testimonials:** fill in `proof` → `items` in both language files (add as many as you like), then set `showProof` to `true`. The section and its menu link appear. Only use quotes the client approved.
 - **Client logos:** put the image files in `assets/`, then list them. A "Trusted by teams at" row appears under the big numbers. Use light logos, and only with the client's permission:
   `"partnerLogos": [{ "name": "Client name", "image": "assets/client.png" }]`
+- **Tabs ("I'm hiring" / "I'm looking for a job"):** they switch the steps and the form on the company page. Words are in `tabs` in both language files. To send people straight to the candidate side, share the link with `?for=candidate` at the end. The candidate form is in both `index.html` and `candidates.html`: change fields in both.
 - **Price:** in both language files, `pricing` → `tiers`. Today there are three, by vetting depth: 15%, 20% and 25% of yearly salary per hire. Each has a `name`, `price`, `example` and `features`. If you change a price, also change its `example` and the last answer in `faq`. The payment promise ("Pay only when they join") is in `pricing` → `terms` and in that same answer.
 
 ## Language links

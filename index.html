@@ -122,13 +122,21 @@
         <div class="split-text">
           <p class="overline" data-i18n="how.kicker2"></p>
           <h2 class="title" data-i18n="how.title"></h2>
-          <p class="note" data-i18n="how.kicker"></p>
+          <div class="tabs" role="tablist" data-i18n-attr="aria-label:tabs.label">
+            <button type="button" class="tab" role="tab" id="tab-how-company" data-tab="company" aria-controls="how-company" aria-selected="true" data-i18n="tabs.company"></button>
+            <button type="button" class="tab" role="tab" id="tab-how-candidate" data-tab="candidate" aria-controls="how-candidate" aria-selected="false" tabindex="-1" data-i18n="tabs.candidate"></button>
+          </div>
         </div>
-        <ol class="spec">
+        <div class="spec-wrap" id="how-company" data-for="company" role="tabpanel" aria-labelledby="tab-how-company"><ol class="spec">
           <li><span class="spec-k"><b>01</b><span data-i18n="how.steps.0.title"></span></span><span class="spec-v" data-i18n="how.steps.0.text"></span></li>
           <li><span class="spec-k"><b>02</b><span data-i18n="how.steps.1.title"></span></span><span class="spec-v" data-i18n="how.steps.1.text"></span></li>
           <li><span class="spec-k"><b>03</b><span data-i18n="how.steps.2.title"></span></span><span class="spec-v" data-i18n="how.steps.2.text"></span></li>
-        </ol>
+        </ol></div>
+        <div class="spec-wrap" id="how-candidate" data-for="candidate" role="tabpanel" aria-labelledby="tab-how-candidate" hidden><ol class="spec">
+          <li><span class="spec-k"><b>01</b><span data-i18n="cand.steps.0.title"></span></span><span class="spec-v" data-i18n="cand.steps.0.text"></span></li>
+          <li><span class="spec-k"><b>02</b><span data-i18n="cand.steps.1.title"></span></span><span class="spec-v" data-i18n="cand.steps.1.text"></span></li>
+          <li><span class="spec-k"><b>03</b><span data-i18n="cand.steps.2.title"></span></span><span class="spec-v" data-i18n="cand.steps.2.text"></span></li>
+        </ol></div>
       </div>
     </section>
 
@@ -193,12 +201,25 @@
     <!-- 8. Request form -->
     <section class="section" id="forms">
       <div class="narrow">
-        <p class="overline" data-i18n="forms.kicker"></p>
-        <h2 class="title" data-i18n="forms.title"></h2>
-        <p class="body" data-i18n="forms.subtitle"></p>
+        <div data-for="company">
+          <p class="overline" data-i18n="forms.kicker"></p>
+          <h2 class="title" data-i18n="forms.title"></h2>
+          <p class="body" data-i18n="forms.subtitle"></p>
+        </div>
+        <div data-for="candidate" hidden>
+          <p class="overline" data-i18n="cand.formKicker"></p>
+          <h2 class="title" data-i18n="cand.formTitle"></h2>
+          <p class="body" data-i18n="cand.formSub"></p>
+        </div>
+
+          <!-- Tabs: switch between the company form and the candidate form -->
+          <div class="tabs" role="tablist" data-i18n-attr="aria-label:tabs.label">
+            <button type="button" class="tab" role="tab" id="tab-form-company" data-tab="company" aria-controls="panel-company" aria-selected="true" data-i18n="tabs.company"></button>
+            <button type="button" class="tab" role="tab" id="tab-form-candidate" data-tab="candidate" aria-controls="panel-candidate" aria-selected="false" tabindex="-1" data-i18n="tabs.candidate"></button>
+          </div>
 
           <!-- 5.1 Company request form -->
-          <div class="panel" id="panel-company" tabindex="-1">
+          <div class="panel" id="panel-company" data-for="company" role="tabpanel" aria-labelledby="tab-form-company" tabindex="-1">
             <form class="form" id="form-company" data-form-type="company" novalidate>
               <p class="req-note" data-i18n="forms.requiredNote"></p>
               <div class="hp" aria-hidden="true"><label for="c-hp">Website URL</label><input id="c-hp" name="website_url" type="text" tabindex="-1" autocomplete="off"></div>
@@ -276,6 +297,84 @@
           <div class="success" hidden tabindex="-1" role="status">
             <svg class="icon-xl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>
             <p data-i18n="forms.company.success"></p>
+          </div>
+        </div>
+
+        <!-- Candidate form: the same one as on candidates.html -->
+        <div class="panel" id="panel-candidate" data-for="candidate" role="tabpanel" aria-labelledby="tab-form-candidate" tabindex="-1" hidden>
+          <form class="form" id="form-candidate" data-form-type="candidate" novalidate>
+            <p class="req-note" data-i18n="forms.requiredNote"></p>
+            <div class="hp" aria-hidden="true"><label for="p-hp">Website URL</label><input id="p-hp" name="website_url" type="text" tabindex="-1" autocomplete="off"></div>
+
+            <div class="grid-2">
+              <div class="field">
+                <label for="p-fullName"><span data-i18n="cand.fields.fullName"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-fullName" name="fullName" type="text" required autocomplete="name">
+                <p class="field-error" id="p-fullName-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-email"><span data-i18n="cand.fields.email"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-email" name="email" type="email" required autocomplete="email" inputmode="email" dir="ltr" data-validate="email">
+                <p class="field-error" id="p-email-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-linkedin"><span data-i18n="cand.fields.linkedin"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-linkedin" name="linkedin" type="url" required inputmode="url" dir="ltr" data-validate="url">
+                <p class="field-error" id="p-linkedin-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-portfolio"><span data-i18n="cand.fields.portfolio"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                <input id="p-portfolio" name="portfolio" type="url" inputmode="url" dir="ltr" data-validate="url">
+                <p class="field-error" id="p-portfolio-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-roleType"><span data-i18n="cand.fields.roleType"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="p-roleType" name="roleType" required data-options="options.roleTypes" data-other="p-roleOther-field"></select>
+                <p class="field-error" id="p-roleType-err"></p>
+              </div>
+              <div class="field" id="p-roleOther-field" hidden>
+                <label for="p-roleOther"><span data-i18n="cand.fields.roleOther"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-roleOther" name="roleOther" type="text" maxlength="80" disabled data-i18n-attr="placeholder:cand.fields.roleOtherHint">
+                <p class="field-error" id="p-roleOther-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-level"><span data-i18n="cand.fields.level"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="p-level" name="level" required data-options="options.levels"></select>
+                <p class="field-error" id="p-level-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-location"><span data-i18n="cand.fields.location"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-location" name="location" type="text" required autocomplete="address-level2">
+                <p class="field-error" id="p-location-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-workSetup"><span data-i18n="cand.fields.workSetup"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="p-workSetup" name="workSetup" required data-options="options.workSetup"></select>
+                <p class="field-error" id="p-workSetup-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-availability"><span data-i18n="cand.fields.availability"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="p-availability" name="availability" required data-options="candOptions.availability"></select>
+                <p class="field-error" id="p-availability-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-salary"><span data-i18n="cand.fields.salary"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                <input id="p-salary" name="salaryExpectation" type="text" data-i18n-attr="placeholder:cand.fields.salaryHint">
+                <p class="field-error" id="p-salary-err"></p>
+              </div>
+            </div>
+            <div class="field">
+                <label for="p-built"><span data-i18n="cand.fields.built"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                <textarea id="p-built" name="proudOf" rows="4" data-i18n-attr="placeholder:cand.fields.builtHint"></textarea>
+                <p class="field-error" id="p-built-err"></p>
+              </div>
+
+            <p class="form-status" role="alert"></p>
+            <button type="submit" class="btn btn-solid btn-block" data-i18n="cand.fields.submit" data-label="cand.fields.submit"></button>
+          </form>
+          <div class="success" hidden tabindex="-1" role="status">
+            <svg class="icon-xl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>
+            <p data-i18n="cand.fields.success"></p>
           </div>
         </div>
       </div>
