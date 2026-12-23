@@ -398,16 +398,18 @@ html[lang="ar"] .hero-title { font-size: clamp(38px, 6vw, 84px); }
   --blur: blur(18px) saturate(170%);
 }
 
-/* Top bar: a floating glass pill. The glass is on ::before so the phone menu can blur the page too. */
-.topbar { top: 12px; background: none; pointer-events: none; }
-.topbar-inner { position: relative; pointer-events: auto; width: calc(100% - 24px); max-width: 1232px; height: 60px; padding-inline: 24px 10px; }
-.topbar-inner::before, .menu nav {
-  background: linear-gradient(rgba(255,255,255,.09), rgba(255,255,255,.02)), rgba(14,14,17,.68);
+/* Top bar: plain and full width, only a soft blur. It is on ::before so the phone menu can blur the page too. */
+.topbar { background: none; }
+.topbar::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(9,9,11,.62);
   -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
-  box-shadow: var(--rim), 0 12px 36px rgba(0,0,0,.4);
+  border-bottom: 1px solid rgba(255,255,255,.07);
 }
-.topbar-inner::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--r-pill); }
-.menu nav { top: 62px; inset-inline-end: -10px; border: 0; border-radius: 24px; background-color: rgba(14,14,17,.86); }
+.topbar-inner { height: 64px; }
+.menu nav {
+  top: 58px; inset-inline-end: 0; border: 1px solid rgba(255,255,255,.1); border-radius: 20px; background: rgba(20,20,23,.92);
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: 0 16px 40px rgba(0,0,0,.45);
+}
 .menu nav a, .nav-links a { border-radius: var(--r-pill); }
 .menu nav a { padding: 12px 16px; }
 .nav-links a:hover, .menu nav a:hover, .lang-switch:hover { color: var(--ink); background: rgba(255,255,255,.1); }
@@ -427,7 +429,8 @@ html[lang="ar"] .hero-title { font-size: clamp(38px, 6vw, 84px); }
   box-shadow: inset 0 1px 0 #fff, inset 0 -8px 16px -10px rgba(20,22,30,.3), 0 8px 28px rgba(255,255,255,.12);
 }
 .btn-solid:hover { background: #fff; }
-.topbar .btn { -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: var(--rim); }
+.topbar .btn, .topbar .btn:hover { min-height: 38px; color: #0b0b0d; background: var(--ink); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; transform: none; }
+.topbar .btn:hover { background: #fff; }
 
 /* Panels: price and request form, with a soft warm light behind for the glass to catch */
 #pricing, #forms { overflow: hidden; background:
@@ -451,6 +454,6 @@ input:focus, select:focus, textarea:focus { border-color: rgba(255,255,255,.85);
 
 @media (min-width: 900px) { .price, .panel { padding: 44px; } }
 @media (prefers-reduced-transparency: reduce) {
-  .topbar-inner::before, .menu nav, .btn:not(.btn-solid), .hero .btn:not(.btn-solid):not(:hover), .price, .panel, .quotes li { background: #1b1b1f; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .topbar::before, .menu nav, .btn:not(.btn-solid):not(.btn-sm), .hero .btn:not(.btn-solid):not(:hover), .price, .panel, .quotes li { background: #1b1b1f; -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 .panel .req-note, .panel .opt { color: var(--muted); }
