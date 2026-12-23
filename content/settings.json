@@ -2,7 +2,7 @@
   "_help": "Settings for the Meshkat page. Replace every value that starts with PASTE_ before launch. Keep the quotes.",
   "formEndpoint": "https://formspree.io/f/mqpbldwv",
   "calendarUrl": "PASTE_YOUR_CALENDAR_LINK_HERE",
-  "contactEmail": "PASTE_YOUR_CONTACT_EMAIL_HERE",
+  "contactEmail": "Haitham@meshkat.io",
   "linkedinUrl": "PASTE_YOUR_LINKEDIN_PAGE_URL_HERE",
   "showProof": false,
   "privacyUrl": "PASTE_YOUR_PRIVACY_POLICY_URL_HERE",

@@ -42,7 +42,7 @@ Open `content/settings.json`:
 ```json
 "formEndpoint": "https://formspree.io/f/...",
 "calendarUrl":  "PASTE_YOUR_CALENDAR_LINK_HERE",
-"contactEmail": "PASTE_YOUR_CONTACT_EMAIL_HERE",
+"contactEmail": "Haitham@meshkat.io",
 "linkedinUrl":  "PASTE_YOUR_LINKEDIN_PAGE_URL_HERE",
 "showProof": false,
 "privacyUrl": "PASTE_YOUR_PRIVACY_POLICY_URL_HERE",
@@ -129,7 +129,6 @@ Then open <http://localhost:8000>.
 - [ ] **Alert email**: `backend/Code.gs` → `NOTIFY_EMAIL`
 - [ ] **Sheet ID**: `backend/Code.gs` → `SHEET_ID`
 - [ ] **Calendar link** (Calendly / Cal.com / Google Calendar): `settings.json` → `calendarUrl`
-- [ ] **Contact email** for the footer: `settings.json` → `contactEmail`
 - [ ] **LinkedIn link** for the footer: `settings.json` → `linkedinUrl`
 - [ ] **Final headline**: pick from the 3 options in `hero.headlineOptions` (move it to the top, in both languages)
 - [ ] **Native review of the Arabic copy**: all of `content/ar.json` (written in natural modern Arabic, but not yet reviewed by a native editor)
