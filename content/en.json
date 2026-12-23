@@ -28,25 +28,7 @@
     "subline": "We find product managers, designers and engineers for startups. Every candidate is interviewed on video and scored before you meet them.",
     "ctaHire": "Hire talent",
     "ctaCall": "Book a 15-min call",
-    "mock": {
-      "tag": "Example",
-      "candidate": "Candidate A · Senior Product Manager",
-      "meta": "7 yrs · Fintech · Open to remote",
-      "video": "Recorded interview · 30 min",
-      "overall": "/ 5 overall",
-      "overallValue": "4.4",
-      "scores": [
-        "Product sense",
-        "Execution",
-        "Data & metrics",
-        "Communication",
-        "Leadership"
-      ],
-      "verdict": "✓ Recommended — ready to meet",
-      "caption": "What you get for every candidate (example)."
-    },
-    "scroll": "Scroll down",
-    "proof": "Every candidate interviewed and scored"
+    "scroll": "Scroll down"
   },
   "how": {
     "kicker": "3 steps",
@@ -72,7 +54,7 @@
     "cards": [
       {
         "title": "Scored, not screened",
-        "text": "Every candidate is rated on the same 5-part scorecard. You compare scores, not CVs."
+        "text": "Every candidate is rated the same way. You compare scores, not CVs."
       },
       {
         "title": "See them before you meet them",
@@ -95,20 +77,7 @@
         "text": "No weeks of silence. You hear from us fast either way."
       }
     ],
-    "kicker": "What you get",
-    "compare": {
-      "names": [
-        "Candidate A",
-        "Candidate B",
-        "Candidate C"
-      ],
-      "values": [
-        "4.4",
-        "4.1",
-        "3.8"
-      ],
-      "note": "Example scores"
-    }
+    "kicker": "What you get"
   },
   "proof": {
     "title": "What clients say",
@@ -377,7 +346,6 @@
     ]
   },
   "strip": {
-    "roles": "Roles we fill",
     "logos": "Trusted by teams at"
   },
   "pricing": {
@@ -387,12 +355,10 @@
     "cta": "Send your role",
     "price": "10%",
     "unit": "of yearly salary, per hire",
-    "for": "It's the same whether you hire one person or a whole team.",
-    "includes": "For each role you get",
     "features": [
       "3 vetted candidates",
       "A recorded interview for each one",
-      "The same 5-part scorecard",
+      "A clear score for each one",
       "We handle the follow-up"
     ],
     "terms": "Pay only when they join. Nothing up front."
@@ -403,7 +369,7 @@
     "items": [
       {
         "q": "What do I get for each candidate?",
-        "a": "A recorded video interview and a score from 1 to 5 in five areas: product sense, execution, data and metrics, communication, and leadership. You can compare people side by side before you book a call."
+        "a": "A recorded video interview and a clear score, so you can compare people before you book a call."
       },
       {
         "q": "How do I start?",
@@ -420,6 +386,30 @@
       {
         "q": "How much does it cost?",
         "a": "10% of the person's yearly salary for each hire. For example, if the salary is $50,000 a year, the fee is $5,000. You pay only when the person joins, and nothing up front."
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "2",
+        "unit": "min",
+        "label": "To brief us"
+      },
+      {
+        "value": "3",
+        "unit": "",
+        "label": "Vetted candidates"
+      },
+      {
+        "value": "0",
+        "unit": "",
+        "label": "To pay up front"
+      },
+      {
+        "value": "1",
+        "unit": "day",
+        "label": "To hear back"
       }
     ]
   }

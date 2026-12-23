@@ -165,7 +165,7 @@
     });
   }
 
-  /* ---------- lists whose length can change: roles or logos, testimonials, FAQ ---------- */
+  /* ---------- lists whose length can change: client logos, testimonials, FAQ ---------- */
   function make(tag, text, className) {
     var el = document.createElement(tag);
     if (text) el.textContent = text;
@@ -180,25 +180,15 @@
   }
   function renderLists() {
     var logos = state.settings.partnerLogos || [];
-    var label = document.getElementById('strip-label');
-    if (label) {
-      label.setAttribute('data-i18n', logos.length ? 'strip.logos' : 'strip.roles');
-      label.textContent = t(label.getAttribute('data-i18n'));
-    }
-    if (logos.length) {
-      fill('strip-list', logos, function (logo) {
-        var li = make('li'), img = make('img');
-        img.src = logo.image;
-        img.alt = logo.name;
-        li.appendChild(img);
-        return li;
-      });
-    } else {
-      // the first nine roles of the form's dropdown
-      fill('strip-list', (get(state.content, 'options.roleTypes') || []).slice(0, 9), function (role) {
-        return make('li', role.label);
-      });
-    }
+    var logoBox = document.getElementById('logos');
+    if (logoBox) logoBox.hidden = !logos.length;
+    fill('logo-list', logos, function (logo) {
+      var li = make('li'), img = make('img');
+      img.src = logo.image;
+      img.alt = logo.name;
+      li.appendChild(img);
+      return li;
+    });
 
     fill('quotes', get(state.content, 'proof.items'), function (item) {
       var li = make('li'), who = make('p', '', 'quote-who');

@@ -2,7 +2,7 @@
 
 Two pages, in English and Arabic:
 
-- `index.html` is for **companies who want to hire**. Order: navigation, hero, roles strip, benefits, how it works, pricing, testimonials (hidden for now), FAQ, request form, final call to action, footer with newsletter.
+- `index.html` is for **companies who want to hire**. Order: navigation, hero, big numbers, benefits, how it works, pricing, testimonials (hidden for now), FAQ, request form, final call to action, footer with newsletter.
 - `candidates.html` is for **product people** who want to submit a profile.
 
 All three forms (company, candidate, newsletter) go to the `formEndpoint` in `content/settings.json`. It is set to Formspree today. The Google Sheet setup below is an alternative.
@@ -55,7 +55,7 @@ Open `content/settings.json`:
   - **Email or LinkedIn not set**: that footer link is hidden.
 - `privacyUrl`: the "Legal" column in the footer is hidden until this is set.
 - **Testimonials:** fill in `proof` → `items` in both language files (add as many as you like), then set `showProof` to `true`. The section and its menu link appear. Only use quotes the client approved.
-- **Client logos:** put the image files in `assets/`, then list them. The strip under the hero switches from "Roles we fill" to "Trusted by teams at". Use light logos, and only with the client's permission:
+- **Client logos:** put the image files in `assets/`, then list them. A "Trusted by teams at" row appears under the big numbers. Use light logos, and only with the client's permission:
   `"partnerLogos": [{ "name": "Client name", "image": "assets/client.png" }]`
 - **Price:** in both language files, `pricing` → `price` and `unit`. Today it is 10% of yearly salary per hire. If you change it, also change `pricing` → `sub` and the last answer in `faq`. The payment promise ("Pay only when they join") is in `pricing` → `terms` and in that same answer.
 
@@ -135,7 +135,6 @@ Then open <http://localhost:8000>.
 - [ ] **Client proof and logos**: hidden until you have approved quotes and logos (see "How to change settings")
 - [ ] **Privacy policy**: the page collects names and emails, so publish one and set `privacyUrl`
 - [ ] **Brand colors**: the top of `assets/style.css` (black page, light text, pale blue `#9cc9ff` accent)
-- [ ] **Example scorecard in the hero**: `hero.mock` in both language files. Change the 5 score names (`scores`) to match your real 5-part scorecard. The candidate shown is a made-up **example** and is labelled "Example" on the page; keep it that way, or swap in a real candidate only with their permission. Bar lengths are set in `index.html` (`--v:92%` etc.).
 - [ ] **Share image**: replace `assets/og-image.png` (1200×630) with the final brand
 - [ ] **Domain name**: connect it in Netlify or Vercel. After that, in `index.html` change `content="assets/og-image.png"` to the full address, for example `content="https://meshkat.co/assets/og-image.png"`, so the share picture works everywhere.
 - [ ] **Roles covered**: the page says product roles only (product manager, product designer, product engineer). Change the copy if this changes.
