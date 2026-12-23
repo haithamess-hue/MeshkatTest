@@ -1,23 +1,25 @@
 {
   "meta": {
-    "title": "Meshkat — Vetted product talent for GCC & MENA startups",
-    "description": "Meshkat finds, interviews and scores product managers, product designers and product engineers for funded startups across the GCC and MENA."
+    "title": "Meshkat — Vetted product talent for startups",
+    "description": "Meshkat finds, interviews and scores product managers, product designers and product engineers for funded startups."
   },
   "nav": {
     "skip": "Skip to content",
     "hire": "Hire talent",
     "langSwitch": "العربية",
     "langSwitchLabel": "Switch to Arabic",
-    "logoAlt": "Meshkat — home"
+    "logoAlt": "Meshkat — home",
+    "candidates": "For candidates",
+    "companies": "For companies"
   },
   "hero": {
-    "eyebrow": "Product hiring for GCC & MENA startups",
+    "eyebrow": "Vetted product talent",
     "headlineOptions": [
-      "Hire vetted product people in days, not months.",
+      "Builders for startups.",
       "Your next product hire, already interviewed.",
       "Product talent, scored before you meet them."
     ],
-    "subline": "We find product managers, designers and engineers for startups in the GCC and MENA. Every candidate is interviewed on video and scored before you meet them.",
+    "subline": "We find product managers, designers and engineers for startups. Every candidate is interviewed on video and scored before you meet them.",
     "ctaHire": "Hire talent",
     "ctaCall": "Book a 15-min call",
     "mock": {
@@ -36,7 +38,8 @@
       ],
       "verdict": "✓ Recommended — ready to meet",
       "caption": "What you get for every candidate (example)."
-    }
+    },
+    "scroll": "Scroll down"
   },
   "how": {
     "kicker": "3 steps",
@@ -54,7 +57,8 @@
         "title": "Hire",
         "text": "You pick. We handle the follow-up."
       }
-    ]
+    ],
+    "kicker2": "Process"
   },
   "why": {
     "title": "Why founders use Meshkat",
@@ -72,10 +76,11 @@
         "text": "PMs, designers and engineers. Nothing else. We know what good looks like."
       },
       {
-        "title": "Built for the region",
-        "text": "Built in Amman for teams across the GCC, Jordan and MENA."
+        "title": "Hired for how you work",
+        "text": "On-site, hybrid or remote. We find people who fit the way your team works."
       }
-    ]
+    ],
+    "kicker": "What you get"
   },
   "proof": {
     "title": "What clients say",
@@ -100,16 +105,19 @@
       "companyWebsite": "Company website",
       "roleTitle": "Role title",
       "roleType": "Role type",
+      "roleOther": "Which role?",
+      "roleOtherHint": "e.g. Solutions Architect, Game Designer",
       "level": "Level",
       "workSetup": "Work setup",
       "location": "City / country",
-      "salaryRange": "Salary range (monthly, with currency)",
-      "salaryHint": "e.g. 2,500–3,500 JOD",
+      "salaryRange": "Salary range (with currency, per month or per year)",
+      "salaryHint": "e.g. $140k–170k a year",
       "timing": "How soon do you need someone?",
       "notes": "Anything else we should know?",
       "submit": "Send request",
       "success": "Thanks — we'll reply within 1 working day."
-    }
+    },
+    "kicker": "Request"
   },
   "options": {
     "roleTypes": [
@@ -122,12 +130,64 @@
         "label": "Product Designer"
       },
       {
+        "value": "UX Researcher",
+        "label": "UX Researcher"
+      },
+      {
         "value": "Product Engineer",
         "label": "Product Engineer"
       },
       {
+        "value": "Frontend Engineer",
+        "label": "Frontend Engineer"
+      },
+      {
+        "value": "Backend Engineer",
+        "label": "Backend Engineer"
+      },
+      {
+        "value": "Full-stack Engineer",
+        "label": "Full-stack Engineer"
+      },
+      {
+        "value": "Mobile Engineer",
+        "label": "Mobile Engineer (iOS / Android)"
+      },
+      {
+        "value": "AI / ML Engineer",
+        "label": "AI / ML Engineer"
+      },
+      {
+        "value": "Data Engineer",
+        "label": "Data Engineer"
+      },
+      {
+        "value": "Data Scientist / Analyst",
+        "label": "Data Scientist / Analyst"
+      },
+      {
+        "value": "DevOps / Platform Engineer",
+        "label": "DevOps / Platform Engineer"
+      },
+      {
+        "value": "QA Engineer",
+        "label": "QA / Test Engineer"
+      },
+      {
+        "value": "Security Engineer",
+        "label": "Security Engineer"
+      },
+      {
+        "value": "Engineering Manager",
+        "label": "Engineering Manager / Tech Lead"
+      },
+      {
+        "value": "Growth / Product Marketing",
+        "label": "Growth / Product Marketing"
+      },
+      {
         "value": "Other",
-        "label": "Other"
+        "label": "Other (type your role)"
       }
     ],
     "levels": [
@@ -193,13 +253,112 @@
   },
   "finalCta": {
     "title": "Rather talk first?",
-    "button": "Book a 15-min call"
+    "button": "Book a 15-min call",
+    "kicker": "Talk to us"
   },
   "footer": {
-    "location": "Meshkat · Amman, Jordan",
+    "location": "Meshkat",
     "contact": "Email us",
     "linkedin": "LinkedIn",
-    "copyright": "© {year} Meshkat. All rights reserved."
+    "copyright": "© {year} Meshkat. All rights reserved.",
+    "credit": "Space photos: NASA · Galaxy: NASA/ESA Hubble"
   },
-  "fallback": "This page needs JavaScript to load. Please refresh, or try another browser."
+  "fallback": "This page needs JavaScript to load. Please refresh, or try another browser.",
+  "stats": {
+    "items": [
+      {
+        "value": "2",
+        "unit": "min",
+        "label": "To brief us"
+      },
+      {
+        "value": "3",
+        "unit": "",
+        "label": "Vetted candidates"
+      },
+      {
+        "value": "5",
+        "unit": "",
+        "label": "Areas scored"
+      },
+      {
+        "value": "1",
+        "unit": "day",
+        "label": "To hear back"
+      }
+    ]
+  },
+  "overview": {
+    "kicker": "The scorecard",
+    "title": "Measured before you meet",
+    "text": "Every candidate is interviewed on video and rated on the same five areas: product sense, execution, data and metrics, communication and leadership. You compare scores side by side, not CVs."
+  },
+  "candidatesMeta": {
+    "title": "Meshkat — For product builders",
+    "description": "Product managers, designers and engineers: share your profile with Meshkat to be considered for startup roles."
+  },
+  "cand": {
+    "eyebrow": "For product builders",
+    "title": "Get matched with startups worth joining.",
+    "sub": "Product managers, designers and engineers: share your profile once. We interview you on video, score you, and introduce you to startups that fit.",
+    "cta": "Submit your profile",
+    "howKicker": "Process",
+    "howTitle": "How it works",
+    "steps": [
+      {
+        "title": "Share your profile",
+        "text": "Your experience, your links and what you want next."
+      },
+      {
+        "title": "Record an interview",
+        "text": "We interview you on video and score you on five areas."
+      },
+      {
+        "title": "Meet startups that fit",
+        "text": "We introduce you to teams hiring for your level and the way you like to work."
+      }
+    ],
+    "formKicker": "Apply",
+    "formTitle": "Submit your profile",
+    "formSub": "Takes about 3 minutes. We'll email you about next steps.",
+    "fields": {
+      "fullName": "Full name",
+      "email": "Email",
+      "linkedin": "LinkedIn profile",
+      "portfolio": "Portfolio, GitHub or website",
+      "roleType": "What do you do?",
+      "roleOther": "Tell us your role",
+      "roleOtherHint": "e.g. Solutions Architect, Game Designer",
+      "level": "Level",
+      "location": "City / country",
+      "workSetup": "Preferred work setup",
+      "availability": "When could you start?",
+      "salary": "Expected salary (with currency, per month or per year)",
+      "salaryHint": "e.g. $140k–170k a year",
+      "built": "Something you built that you're proud of",
+      "builtHint": "A product, a feature, a launch… and the impact it had.",
+      "submit": "Submit profile",
+      "success": "Thanks, your profile is in. We'll email you about next steps."
+    }
+  },
+  "candOptions": {
+    "availability": [
+      {
+        "value": "Now",
+        "label": "Now"
+      },
+      {
+        "value": "Within 1 month",
+        "label": "Within 1 month"
+      },
+      {
+        "value": "1-3 months",
+        "label": "1–3 months"
+      },
+      {
+        "value": "Just exploring",
+        "label": "Just exploring"
+      }
+    ]
+  }
 }

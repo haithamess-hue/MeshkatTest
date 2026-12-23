@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="is-loading" data-meta="candidatesMeta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The title and description below are English fallbacks for search engines and link previews.
+       On the live page they are replaced from content/en.json or content/ar.json. -->
+  <title>Meshkat — For product builders</title>
+  <meta name="description" content="Product managers, designers and engineers: share your profile with Meshkat to be considered for startup roles.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Sharing (Open Graph / social cards) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Meshkat">
+  <meta property="og:title" content="Meshkat — For product builders">
+  <meta property="og:description" content="Product managers, designers and engineers: share your profile with Meshkat to be considered for startup roles.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/icon-512.png" sizes="512x512" type="image/png">
+  <link rel="icon" href="assets/favicon-64.png" sizes="64x64" type="image/png">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip"></a>
+
+  <noscript><p class="fallback">This page needs JavaScript to load. Please refresh, or try another browser. · تحتاج هذه الصفحة إلى JavaScript لتعمل.</p></noscript>
+  <p class="fallback" id="load-error" hidden>This page could not load. Please refresh. · تعذّر تحميل الصفحة، يرجى التحديث.</p>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="wide topbar-inner">
+      <a class="logo" href="index.html"><img class="logo-square" src="assets/icon-512.png" width="512" height="512" alt="" data-i18n-attr="alt:nav.logoAlt"></a>
+      <div class="topbar-actions">
+        <a class="nav-link" href="index.html" data-i18n="nav.companies"></a>
+        <button type="button" class="lang-switch" id="lang-switch" data-i18n="nav.langSwitch" data-i18n-attr="aria-label:nav.langSwitchLabel"></button>
+        <a class="btn btn-sm" href="#forms" data-goto="candidate" data-i18n="cand.cta"></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero: orbital sunrise photo -->
+    <section class="hero hero-sunrise" id="top">
+      <div class="wide hero-inner">
+        <p class="overline" data-i18n="cand.eyebrow"></p>
+        <h1 class="hero-title" data-i18n="cand.title"></h1>
+        <p class="hero-sub" data-i18n="cand.sub"></p>
+        <div class="hero-ctas">
+          <a class="btn btn-solid" href="#forms" data-goto="candidate" data-i18n="cand.cta"></a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#how" data-i18n-attr="aria-label:hero.scroll">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- 2. How it works: spec table -->
+    <section class="section" id="how">
+      <div class="wide split">
+        <div class="split-text">
+          <p class="overline" data-i18n="cand.howKicker"></p>
+          <h2 class="title" data-i18n="cand.howTitle"></h2>
+        </div>
+        <ol class="spec">
+          <li><span class="spec-k"><b>01</b><span data-i18n="cand.steps.0.title"></span></span><span class="spec-v" data-i18n="cand.steps.0.text"></span></li>
+          <li><span class="spec-k"><b>02</b><span data-i18n="cand.steps.1.title"></span></span><span class="spec-v" data-i18n="cand.steps.1.text"></span></li>
+          <li><span class="spec-k"><b>03</b><span data-i18n="cand.steps.2.title"></span></span><span class="spec-v" data-i18n="cand.steps.2.text"></span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3. Candidate profile form -->
+    <section class="section" id="forms">
+      <div class="narrow">
+        <p class="overline" data-i18n="cand.formKicker"></p>
+        <h2 class="title" data-i18n="cand.formTitle"></h2>
+        <p class="body" data-i18n="cand.formSub"></p>
+
+        <div class="panel" id="panel-candidate" tabindex="-1">
+          <form class="form" id="form-candidate" data-form-type="candidate" novalidate>
+            <p class="req-note" data-i18n="forms.requiredNote"></p>
+            <div class="hp" aria-hidden="true"><label for="p-hp">Website URL</label><input id="p-hp" name="website_url" type="text" tabindex="-1" autocomplete="off"></div>
+
+            <div class="grid-2">
+              <div class="field">
+                <label for="p-fullName"><span data-i18n="cand.fields.fullName"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-fullName" name="fullName" type="text" required autocomplete="name">
+                <p class="field-error" id="p-fullName-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-email"><span data-i18n="cand.fields.email"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-email" name="email" type="email" required autocomplete="email" inputmode="email" dir="ltr" data-validate="email">
+                <p class="field-error" id="p-email-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-linkedin"><span data-i18n="cand.fields.linkedin"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-linkedin" name="linkedin" type="url" required inputmode="url" dir="ltr" data-validate="url">
+                <p class="field-error" id="p-linkedin-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-portfolio"><span data-i18n="cand.fields.portfolio"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                <input id="p-portfolio" name="portfolio" type="url" inputmode="url" dir="ltr" data-validate="url">
+                <p class="field-error" id="p-portfolio-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-roleType"><span data-i18n="cand.fields.roleType"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="p-roleType" name="roleType" required data-options="options.roleTypes" data-other="p-roleOther-field"></select>
+                <p class="field-error" id="p-roleType-err"></p>
+              </div>
+              <div class="field" id="p-roleOther-field" hidden>
+                <label for="p-roleOther"><span data-i18n="cand.fields.roleOther"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-roleOther" name="roleOther" type="text" maxlength="80" disabled data-i18n-attr="placeholder:cand.fields.roleOtherHint">
+                <p class="field-error" id="p-roleOther-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-level"><span data-i18n="cand.fields.level"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="p-level" name="level" required data-options="options.levels"></select>
+                <p class="field-error" id="p-level-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-location"><span data-i18n="cand.fields.location"></span><span class="req" aria-hidden="true">*</span></label>
+                <input id="p-location" name="location" type="text" required autocomplete="address-level2">
+                <p class="field-error" id="p-location-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-workSetup"><span data-i18n="cand.fields.workSetup"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="p-workSetup" name="workSetup" required data-options="options.workSetup"></select>
+                <p class="field-error" id="p-workSetup-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-availability"><span data-i18n="cand.fields.availability"></span><span class="req" aria-hidden="true">*</span></label>
+                <select id="p-availability" name="availability" required data-options="candOptions.availability"></select>
+                <p class="field-error" id="p-availability-err"></p>
+              </div>
+              <div class="field">
+                <label for="p-salary"><span data-i18n="cand.fields.salary"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                <input id="p-salary" name="salaryExpectation" type="text" data-i18n-attr="placeholder:cand.fields.salaryHint">
+                <p class="field-error" id="p-salary-err"></p>
+              </div>
+            </div>
+            <div class="field">
+                <label for="p-built"><span data-i18n="cand.fields.built"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                <textarea id="p-built" name="proudOf" rows="4" data-i18n-attr="placeholder:cand.fields.builtHint"></textarea>
+                <p class="field-error" id="p-built-err"></p>
+              </div>
+
+            <p class="form-status" role="alert"></p>
+            <button type="submit" class="btn btn-solid btn-block" data-i18n="cand.fields.submit" data-label="cand.fields.submit"></button>
+          </form>
+          <div class="success" hidden tabindex="-1" role="status">
+            <svg class="icon-xl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>
+            <p data-i18n="cand.fields.success"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wide footer-inner">
+      <p data-i18n="footer.location"></p>
+      <p class="footer-links">
+        <a href="index.html" data-i18n="nav.companies"></a>
+        <a href="#" data-link="email" data-i18n="footer.contact"></a>
+        <a href="#" data-link="linkedin" target="_blank" rel="noopener" data-i18n="footer.linkedin"></a>
+      </p>
+      <p class="credit" data-i18n="footer.credit"></p>
+      <p data-i18n="footer.copyright"></p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

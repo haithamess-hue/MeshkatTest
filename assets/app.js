@@ -72,9 +72,11 @@
     root.lang = state.lang;
     root.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
 
-    document.title = t('meta.title');
+    // Each page names its own title/description block with <html data-meta="..."> (default: meta)
+    var metaKey = root.getAttribute('data-meta') || 'meta';
+    document.title = t(metaKey + '.title');
     var desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute('content', t('meta.description'));
+    if (desc) desc.setAttribute('content', t(metaKey + '.description'));
 
     var year = String(new Date().getFullYear());
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
@@ -99,6 +101,7 @@
       options.forEach(function (o) { sel.add(new Option(o.label, o.value)); });
       sel.value = current;
       if (sel.value !== current || !current) sel.value = '';
+      syncOther(sel);
     });
 
     // checkbox groups
@@ -136,6 +139,30 @@
     });
   }
 
+  /* ---------- "Other" answers ----------
+     A <select data-other="id-of-a-field"> shows that field only while "Other" is chosen,
+     and makes it required then. Hidden, it is not checked or sent. */
+  function syncOther(sel) {
+    var id = sel.getAttribute('data-other');
+    var field = id && document.getElementById(id);
+    if (!field) return;
+    var show = sel.value === 'Other';
+    var input = field.querySelector('input, textarea');
+    field.hidden = !show;
+    input.disabled = !show;
+    input.required = show;
+    if (!show) showError(field, '');
+  }
+  function setupOther() {
+    document.querySelectorAll('select[data-other]').forEach(function (sel) {
+      sel.addEventListener('change', function () {
+        syncOther(sel);
+        if (sel.value === 'Other') document.getElementById(sel.getAttribute('data-other')).querySelector('input, textarea').focus();
+      });
+      syncOther(sel);
+    });
+  }
+
   function applySettings() {
     var s = state.settings;
 
@@ -159,18 +186,22 @@
       else a.hidden = true;
     });
 
-    document.getElementById('proof').hidden = s.showProof !== true;
+    var proof = document.getElementById('proof');
+    if (proof) proof.hidden = s.showProof !== true;
   }
 
   /* ---------- "Hire talent" buttons ---------- */
   function setupGoto() {
-    // Every "Hire talent" button scrolls to the request form
+    // Every [data-goto] button scrolls to this page's form
     document.addEventListener('click', function (e) {
       var link = e.target.closest('[data-goto]');
       if (!link) return;
       e.preventDefault();
-      document.getElementById('forms').scrollIntoView();
-      document.getElementById('panel-company').focus({ preventScroll: true });
+      var forms = document.getElementById('forms');
+      var panel = forms && forms.querySelector('.panel');
+      if (!forms) return;
+      forms.scrollIntoView();
+      if (panel) panel.focus({ preventScroll: true });
     });
   }
 
@@ -228,7 +259,7 @@
 
   function validateForm(form) {
     var firstBad = null;
-    form.querySelectorAll('input:not([type="checkbox"]):not([name="website_url"]), select, textarea').forEach(function (el) {
+    form.querySelectorAll('input:not([type="checkbox"]):not([name="website_url"]):not(:disabled), select, textarea:not(:disabled)').forEach(function (el) {
       var key = checkControl(el);
       if (fieldOf(el).querySelector('.field-error')) showError(fieldOf(el), key);
       if (key && !firstBad) firstBad = el;
@@ -323,7 +354,15 @@
       button.setAttribute('data-busy', '');
       button.textContent = t('forms.sending');
 
-      fetch(state.settings.formEndpoint, { method: 'POST', mode: 'no-cors', body: buildBody(form) })
+      var endpoint = state.settings.formEndpoint;
+      // Formspree answers with JSON when asked, so we can confirm the answer was saved.
+      // Google Apps Script can't, so it is sent "fire and forget" instead.
+      var request = /formspree\.io/.test(endpoint)
+        ? fetch(endpoint, { method: 'POST', headers: { Accept: 'application/json' }, body: buildBody(form) })
+            .then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); })
+        : fetch(endpoint, { method: 'POST', mode: 'no-cors', body: buildBody(form) });
+
+      request
         .then(function () { showSuccess(form); })
         .catch(function () { setStatus(form, 'forms.errorNetwork'); })
         .then(function () {
@@ -337,6 +376,7 @@
   /* ---------- start ---------- */
   function start() {
     setupGoto();
+    setupOther();
     document.querySelectorAll('form[data-form-type]').forEach(setupForm);
     document.getElementById('lang-switch').addEventListener('click', function () {
       setLanguage(state.lang === 'en' ? 'ar' : 'en').catch(function (err) {
