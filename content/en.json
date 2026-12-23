@@ -116,7 +116,8 @@
       "timing": "How soon do you need someone?",
       "notes": "Anything else we should know?",
       "submit": "Send request",
-      "success": "Thanks — we'll reply within 1 working day."
+      "success": "Thanks — we'll reply within 1 working day.",
+      "vetting": "How deep should we vet?"
     },
     "kicker": "Request"
   },
@@ -244,6 +245,24 @@
         "value": "Just exploring",
         "label": "Just exploring"
       }
+    ],
+    "vetting": [
+      {
+        "value": "Standard vet (15%)",
+        "label": "Standard vet (15%)"
+      },
+      {
+        "value": "Deep vet (20%)",
+        "label": "Deep vet (20%)"
+      },
+      {
+        "value": "Full vet (25%)",
+        "label": "Full vet (25%)"
+      },
+      {
+        "value": "Not sure yet",
+        "label": "Not sure yet"
+      }
     ]
   },
   "errors": {
@@ -349,7 +368,6 @@
     "kicker": "Pricing",
     "title": "Pick how deep we vet",
     "sub": "Every role gets vetted candidates. The deeper we check them, the higher the fee.",
-    "cta": "Send your role",
     "unit": "of yearly salary, per hire",
     "terms": "Pay only when they join. Nothing up front.",
     "tiers": [
@@ -362,7 +380,8 @@
           "A recorded interview for each one",
           "A clear score for each one",
           "We handle the follow-up"
-        ]
+        ],
+        "cta": "Choose Standard"
       },
       {
         "name": "Deep vet",
@@ -372,7 +391,8 @@
           "Everything in Standard",
           "A live interview with our team",
           "Written notes on strengths and risks"
-        ]
+        ],
+        "cta": "Choose Deep"
       },
       {
         "name": "Full vet",
@@ -382,7 +402,8 @@
           "Everything in Deep",
           "A practical task for your role",
           "Reference checks"
-        ]
+        ],
+        "cta": "Choose Full"
       }
     ]
   },

@@ -152,13 +152,15 @@
             <p class="stat-label" data-i18n="pricing.unit"></p>
             <p class="example" data-i18n="pricing.tiers.0.example"></p>
             <ul><li data-i18n="pricing.tiers.0.features.0"></li><li data-i18n="pricing.tiers.0.features.1"></li><li data-i18n="pricing.tiers.0.features.2"></li><li data-i18n="pricing.tiers.0.features.3"></li></ul>
+            <a class="btn" href="#forms" data-goto="company" data-tier="Standard vet (15%)" data-i18n="pricing.tiers.0.cta"></a>
           </li>
-          <li class="price">
+          <li class="price price-top">
             <h3 data-i18n="pricing.tiers.1.name"></h3>
             <p class="stat" data-i18n="pricing.tiers.1.price"></p>
             <p class="stat-label" data-i18n="pricing.unit"></p>
             <p class="example" data-i18n="pricing.tiers.1.example"></p>
             <ul><li data-i18n="pricing.tiers.1.features.0"></li><li data-i18n="pricing.tiers.1.features.1"></li><li data-i18n="pricing.tiers.1.features.2"></li></ul>
+            <a class="btn btn-solid" href="#forms" data-goto="company" data-tier="Deep vet (20%)" data-i18n="pricing.tiers.1.cta"></a>
           </li>
           <li class="price">
             <h3 data-i18n="pricing.tiers.2.name"></h3>
@@ -166,11 +168,11 @@
             <p class="stat-label" data-i18n="pricing.unit"></p>
             <p class="example" data-i18n="pricing.tiers.2.example"></p>
             <ul><li data-i18n="pricing.tiers.2.features.0"></li><li data-i18n="pricing.tiers.2.features.1"></li><li data-i18n="pricing.tiers.2.features.2"></li></ul>
+            <a class="btn" href="#forms" data-goto="company" data-tier="Full vet (25%)" data-i18n="pricing.tiers.2.cta"></a>
           </li>
         </ol>
         <div class="tiers-end">
           <p class="terms" data-i18n="pricing.terms"></p>
-          <a class="btn btn-solid" href="#forms" data-goto="company" data-i18n="pricing.cta"></a>
         </div>
       </div>
     </section>
@@ -279,6 +281,11 @@
                   <input id="c-salaryRange" name="salaryRange" type="text" data-i18n-attr="placeholder:forms.company.salaryHint">
                   <p class="field-error" id="c-salaryRange-err"></p>
                 </div>
+              </div>
+              <div class="field">
+                <label for="c-vetting"><span data-i18n="forms.company.vetting"></span> <span class="opt">(<span data-i18n="forms.optional"></span>)</span></label>
+                <select id="c-vetting" name="vetting" data-options="options.vetting"></select>
+                <p class="field-error" id="c-vetting-err"></p>
               </div>
               <div class="field">
                 <label for="c-timing"><span data-i18n="forms.company.timing"></span><span class="req" aria-hidden="true">*</span></label>

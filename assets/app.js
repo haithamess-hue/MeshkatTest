@@ -312,6 +312,9 @@
       var forms = document.getElementById('forms');
       if (!forms) return;
       selectTab(link.getAttribute('data-goto'));
+      // a pricing button also fills in the tier the visitor chose
+      var tier = link.getAttribute('data-tier');
+      if (tier) document.getElementById('c-vetting').value = tier;
       var panel = forms.querySelector('.panel:not([hidden])');
       forms.scrollIntoView();
       if (panel) panel.focus({ preventScroll: true });

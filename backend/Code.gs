@@ -40,6 +40,7 @@ const FORMS = {
       ['location', 'City / country'],
       ['salaryRange', 'Salary range'],
       ['timing', 'How soon'],
+      ['vetting', 'Vetting depth'],
       ['notes', 'Anything else'],
     ],
     subject: function (p) {
